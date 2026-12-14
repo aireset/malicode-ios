@@ -4,7 +4,7 @@
 <dict>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)dev.opencode.mobile.push</string>
+		<string>$(AppIdentifierPrefix)br.com.grupomali.malicode.push</string>
 	</array>
 </dict>
 </plist>

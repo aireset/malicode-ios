@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>OpenCodePushKeychainGroup</key>
-	<string>$(AppIdentifierPrefix)dev.opencode.mobile.push</string>
+	<string>$(AppIdentifierPrefix)br.com.grupomali.malicode.push</string>
 	<key>NSExtension</key>
 	<dict>
 		<key>NSExtensionPointIdentifier</key>
