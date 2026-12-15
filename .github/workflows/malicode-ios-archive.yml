@@ -1,0 +1,92 @@
+name: MaliCode iOS archive
+
+# Builds the unsigned device archive of the MaliCode fork on a GitHub-hosted
+# runner. No secrets here: signing and the TestFlight upload happen elsewhere,
+# from the artifact this workflow uploads.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Marketing version (SemVer); empty reads the VERSION file
+        required: false
+        default: ''
+        type: string
+  pull_request:
+    paths:
+      - ios/**
+      - shared/**
+      - .github/workflows/malicode-ios-archive.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  archive:
+    # Same-repository branches only: a fork PR must not spend macOS minutes.
+    if: >-
+      github.repository == 'aireset/malicode-ios' &&
+      (github.event_name != 'pull_request' ||
+       github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: macos-26
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: ios/OpenCode Mobile
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # The app embeds a Kotlin Multiplatform framework built by Gradle.
+      - name: Set up JDK 17
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+
+      - name: Install Android compile SDK 37.1
+        working-directory: .
+        run: ./scripts/ensure-android-platform.sh 37.1
+
+      - name: Resolve Swift Package dependencies
+        run: bash ../../.github/scripts/resolve-ios-packages.sh
+
+      - name: Archive Release for iOS device (unsigned)
+        env:
+          VERSION_INPUT: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          version="${VERSION_INPUT:-}"
+          [[ -n "$version" ]] || version="$(../../scripts/read-app-version.sh ios)"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Invalid version: $version"; exit 1; }
+          # shortcut: the run number is the build number, pass an explicit one if a re-upload of an old run is ever needed
+          xcodebuild archive \
+            -project "OpenCode Mobile.xcodeproj" \
+            -scheme "OpenCode Mobile" \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/MaliCode.xcarchive" \
+            MARKETING_VERSION="$version" \
+            CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
+            CODE_SIGNING_ALLOWED=NO
+          app="$RUNNER_TEMP/MaliCode.xcarchive/Products/Applications/OpenCode Mobile.app"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = br.com.grupomali.malicode
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$app/Info.plist")" = MaliCode
+          test ! -e "$app/GoogleService-Info.plist"
+          ditto -c -k --keepParent "$RUNNER_TEMP/MaliCode.xcarchive" "$RUNNER_TEMP/MaliCode-unsigned.xcarchive.zip"
+
+      - name: Upload unsigned archive
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: malicode-unsigned-xcarchive
+          path: ${{ runner.temp }}/MaliCode-unsigned.xcarchive.zip
+          if-no-files-found: error
+          retention-days: 14
