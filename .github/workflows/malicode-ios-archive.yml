@@ -68,6 +68,8 @@ jobs:
           [[ -n "$version" ]] || version="$(../../scripts/read-app-version.sh ios)"
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Invalid version: $version"; exit 1; }
           # shortcut: the run number is the build number, pass an explicit one if a re-upload of an old run is ever needed
+          # shortcut: -Onone because Swift 6.3.3 (Xcode 26.6) crashes in EarlyPerfInliner on
+          # OpenCodeOverlayHostingController.deinit; drop the override once a fixed Xcode is on the runner.
           xcodebuild archive \
             -project "OpenCode Mobile.xcodeproj" \
             -scheme "OpenCode Mobile" \
@@ -76,6 +78,7 @@ jobs:
             -archivePath "$RUNNER_TEMP/MaliCode.xcarchive" \
             MARKETING_VERSION="$version" \
             CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
+            SWIFT_OPTIMIZATION_LEVEL=-Onone \
             CODE_SIGNING_ALLOWED=NO
           app="$RUNNER_TEMP/MaliCode.xcarchive/Products/Applications/OpenCode Mobile.app"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = br.com.grupomali.malicode
