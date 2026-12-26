@@ -1,7 +1,8 @@
 import Foundation
 import os
+@testable import OpenCode_Mobile
 
-/// Firebase project values read from the configured `FirebaseApp` options.
+/// Synthetic configuration for the legacy feedback contract tests.
 nonisolated struct FirebaseFeedbackConfiguration: Equatable, Sendable {
     static let bundleIdentifier = "dev.opencode.mobile"
 
@@ -11,13 +12,8 @@ nonisolated struct FirebaseFeedbackConfiguration: Equatable, Sendable {
     var bundleIdentifier: String = Self.bundleIdentifier
 }
 
-/// Release report submitter (#721): App Check token from the SDK, everything
-/// else over Firebase REST. Anonymous Auth (refresh, or sign up again), one
-/// Storage upload per attachment, then one Firestore `documents:commit` that
-/// creates the report and stamps the per-user rate limit.
-///
-/// Compiled in every configuration so the stub tests cover it; only the
-/// release seam constructs it with a real App Check token provider.
+/// Kept in the test target to exercise the upstream REST contract with stub
+/// requests. This transport is excluded from every application build.
 nonisolated final class FirebaseFeedbackRESTSubmitter: FeedbackSubmitter {
     static var failedMessage: String {
         String(localized: "feedback.error.failed", defaultValue: "Couldn't send the report.")
@@ -40,9 +36,9 @@ nonisolated final class FirebaseFeedbackRESTSubmitter: FeedbackSubmitter {
         configuration: FirebaseFeedbackConfiguration,
         appCheckToken: @escaping @Sendable () async throws -> String,
         tokenStore: any FeedbackRefreshTokenStore,
-        cooldownStore: any FeedbackCooldownStore = UserDefaultsFeedbackCooldownStore(),
-        now: @escaping @Sendable () -> Date = { Date() },
-        session: URLSession = .shared
+        cooldownStore: any FeedbackCooldownStore,
+        now: @escaping @Sendable () -> Date,
+        session: URLSession
     ) {
         self.configuration = configuration
         self.appCheckToken = appCheckToken

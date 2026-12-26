@@ -1,15 +1,11 @@
 import Foundation
 
-/// OPE-124 product Analytics taxonomy. Feature / Screen Model code calls these
-/// helpers only — never Firebase. All sends go through
-/// `OpenCodeReleaseObservability.logProductEvent` (consent + Debug gate).
+/// Preserve the shared event taxonomy without collecting product events on iOS.
 enum ProductAnalytics {
     private static var suppressions = 0
 
-    /// Where events go; tests swap it to see what would be sent.
-    static var sink: (_ name: String, _ parameters: [String: String]) -> Void = { name, parameters in
-        OpenCodeReleaseObservability.logProductEvent(name: name, parameters: parameters)
-    }
+    /// Tests can observe the events. The app has no analytics transport.
+    static var sink: (_ name: String, _ parameters: [String: String]) -> Void = { _, _ in }
 
     /// True while a `suppress()` handle is open: nothing is logged.
     static var isSuppressed: Bool { suppressions > 0 }

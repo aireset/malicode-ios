@@ -83,8 +83,10 @@ xcodebuild build \
   CODE_SIGNING_ALLOWED=NO
 ```
 
-Builds from source never include Firebase. Crash reporting and analytics are
-only in the store builds.
+MaliCode iOS builds omit the Firebase SDK in Debug, Lab and Release.
+Feedback opens the system share sheet. Product analytics, crash uploads,
+remote flags and Firebase push are inactive. See the
+[iOS verification guide](docs/ios-sem-firebase.md) for local checks and limitations.
 
 ### Repo scripts
 

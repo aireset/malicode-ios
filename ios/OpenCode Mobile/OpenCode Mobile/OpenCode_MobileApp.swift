@@ -20,7 +20,6 @@ struct OpenCode_MobileApp: App {
         _ = ThemeManager.shared
         _ = OpenCodeTextInputFocusMonitor.shared
         _ = OpenCodeKeyboardFocusState.shared
-        OpenCodeReleaseObservability.initialize()
         MainThreadHangWatchdog.shared.start()
         BadgeIconResolver.shared.configure(
             profileStore: Container.shared.connectionProfileStore(),

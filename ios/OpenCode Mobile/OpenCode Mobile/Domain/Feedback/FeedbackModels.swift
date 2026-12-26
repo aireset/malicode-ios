@@ -134,7 +134,7 @@ nonisolated enum FeedbackSubmitResult: Equatable, Sendable {
     case rateLimited(retryAfterSeconds: Int)
     case unverified
     case failed(message: String)
-    /// Debug builds (and builds without Firebase) hand the report to the share sheet.
+    /// The screen hands the report to the system share sheet.
     case shareInstead(FeedbackSharePayload)
 }
 
@@ -160,7 +160,7 @@ nonisolated protocol FeedbackSubmitter: Sendable {
     func issueStatus(reportID: String) async -> FeedbackIssueStatus
 }
 
-/// Debug submitter: never touches the network; the screen opens the share sheet.
+/// Local submitter. The screen opens the share sheet for the user to choose a destination.
 nonisolated struct ShareFeedbackSubmitter: FeedbackSubmitter {
     func submit(_ submission: FeedbackSubmission) async -> FeedbackSubmitResult {
         .shareInstead(FeedbackSharePayloadBuilder.payload(for: submission))
