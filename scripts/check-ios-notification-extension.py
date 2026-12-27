@@ -1,4 +1,4 @@
-"""Read an iOS archive folder or workflow ZIP without loading the application or extension."""
+"""Read an iOS archive folder, workflow ZIP or exported IPA without loading the application or extension."""
 
 import argparse
 import plistlib
@@ -85,9 +85,15 @@ def check_firebase_files(app):
 def check(archive, app_id, version, build, *, reject_firebase_files):
     if Path(archive.name).suffix != ".xcarchive" or is_link(archive) or not archive.is_dir():
         raise ArchiveError("Expected a local, unpacked .xcarchive directory.")
-    apps = bundles(archive, ("Products", "Applications"), ".app")
+    check_product(
+        archive, ("Products", "Applications"), app_id, version, build, reject_firebase_files=reject_firebase_files,
+    )
+
+
+def check_product(root, folders, app_id, version, build, *, reject_firebase_files):
+    apps = bundles(root, folders, ".app")
     if len(apps) != 1:
-        raise ArchiveError("Expected exactly one .app in Products/Applications.")
+        raise ArchiveError(f"Expected exactly one .app in {'/'.join(folders)}.")
     app = read_info(apps[0])
     if app.get("CFBundleIdentifier") != app_id:
         raise ArchiveError("Unexpected app CFBundleIdentifier.")
@@ -131,7 +137,13 @@ def check_zip(path, app_id, version, build, *, reject_firebase_files):
             names = source.namelist()
             if len(set(names)) != len(names):
                 raise ArchiveError("The ZIP contains duplicate entries.")
-            roots = bundles(zipfile.Path(source), (), ".xcarchive")
+            root = zipfile.Path(source)
+            if path.suffix.lower() == ".ipa":
+                check_product(
+                    root, ("Payload",), app_id, version, build, reject_firebase_files=reject_firebase_files,
+                )
+                return
+            roots = bundles(root, (), ".xcarchive")
             if len(roots) != 1:
                 raise ArchiveError("Expected exactly one .xcarchive at the root of the ZIP.")
             check(roots[0], app_id, version, build, reject_firebase_files=reject_firebase_files)
@@ -154,7 +166,7 @@ def main():
     try:
         if not re.fullmatch(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+", args.app_id):
             raise ArchiveError("Expected an app bundle ID in reverse DNS notation.")
-        verify = check_zip if args.archive.suffix.lower() == ".zip" else check
+        verify = check_zip if args.archive.suffix.lower() in (".zip", ".ipa") else check
         verify(
             args.archive, args.app_id, args.version, args.build,
             reject_firebase_files=args.reject_firebase_files,
