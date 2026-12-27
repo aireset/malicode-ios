@@ -1,9 +1,7 @@
 import Foundation
 import Observation
 
-/// Persists in-app consent for Firebase collection: product / custom Analytics
-/// events (OPE-129) and, since #755, Crashlytics and automatic Analytics too.
-/// Default is on for the tester phase.
+/// Keeps the existing local preference across updates. No SDK reads this value.
 @Observable
 final class AnalyticsConsentPreferences {
     static let shared = AnalyticsConsentPreferences()
@@ -12,7 +10,7 @@ final class AnalyticsConsentPreferences {
         static let productAnalyticsConsented = "productAnalyticsConsented"
     }
 
-    /// Tester-phase default: product events are on until the user opts out.
+    /// Preserve the original default for existing profiles.
     static let defaultProductAnalyticsConsented = true
 
     private let defaults: UserDefaults

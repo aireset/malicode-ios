@@ -1100,7 +1100,7 @@ extension Container {
             HomeDisplayPreferences.shared.clear()
             AppearancePreferences.shared.clear()
             AnalyticsConsentPreferences.shared.clear()
-            // Apply the reset default to Crashlytics and Analytics collection now, not at next launch.
+            // Preserve the saved default when clearing local preferences.
             OpenCodeReleaseObservability.setProductAnalyticsConsented(
                 AnalyticsConsentPreferences.shared.productAnalyticsConsented
             )

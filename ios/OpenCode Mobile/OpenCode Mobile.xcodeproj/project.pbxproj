@@ -10,12 +10,7 @@
 		OCK000000000000000000003 /* OpenCodeKit in Frameworks */ = {isa = PBXBuildFile; productRef = OCK000000000000000000002 /* OpenCodeKit */; };
 		638DA94C2FCB348E0055985D /* Factory in Frameworks */ = {isa = PBXBuildFile; productRef = 63OC00022FA93400002BDFFC /* Factory */; };
 		638DA94D2FCB348E0055985D /* Factory in Frameworks */ = {isa = PBXBuildFile; productRef = 63OC00022FA93400002BDFFC /* Factory */; };
-		63OCFIREBF00100002BDFFC /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = 63OCFIREPROD001002BDFFC /* FirebaseAnalyticsCore */; };
-		63OCFIREBF00200002BDFFC /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 63OCFIREPROD002002BDFFC /* FirebaseCrashlytics */; };
-		63OCFIREBF00300002BDFFC /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = 63OCFIREPROD003002BDFFC /* FirebaseRemoteConfig */; };
-		63OCFIREBF00400002BDFFC /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 63OCFIREPROD004002BDFFC /* FirebaseAppCheck */; };
 		63OCRELNOTES001002BDFFC0 /* release-notes.json in Resources */ = {isa = PBXBuildFile; fileRef = 63OCRELNOTES002002BDFFC0 /* release-notes.json */; };
-		63OCPUSH0018000002BDFFC0 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 63OCPUSH0017000002BDFFC0 /* FirebaseMessaging */; };
 		63OCPUSH0016000002BDFFC0 /* OpenCodeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 63OCPUSH0015000002BDFFC0 /* OpenCodeKit */; };
 		63OCPUSH0012000002BDFFC0 /* OpenCode Mobile Notifications.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 63OCPUSH0002000002BDFFC0 /* OpenCode Mobile Notifications.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
@@ -66,9 +61,22 @@
 		63OCPUSH0002000002BDFFC0 /* OpenCode Mobile Notifications.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "OpenCode Mobile Notifications.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		63369CF12FA933AE002BDFFC /* Exceptions for "OpenCode Mobile" folder in "OpenCode Mobile" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"GoogleService-Info.plist",
+			);
+			target = 63369C0E2FA933AE002BDFFC /* OpenCode Mobile */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		63369C112FA933AE002BDFFC /* OpenCode Mobile */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				63369CF12FA933AE002BDFFC /* Exceptions for "OpenCode Mobile" folder in "OpenCode Mobile" target */,
+			);
 			path = "OpenCode Mobile";
 			sourceTree = "<group>";
 		};
@@ -96,11 +104,6 @@
 			files = (
 				638DA94C2FCB348E0055985D /* Factory in Frameworks */,
 				OCK000000000000000000003 /* OpenCodeKit in Frameworks */,
-				63OCFIREBF00100002BDFFC /* FirebaseAnalyticsCore in Frameworks */,
-				63OCFIREBF00200002BDFFC /* FirebaseCrashlytics in Frameworks */,
-				63OCFIREBF00300002BDFFC /* FirebaseRemoteConfig in Frameworks */,
-				63OCFIREBF00400002BDFFC /* FirebaseAppCheck in Frameworks */,
-				63OCPUSH0018000002BDFFC0 /* FirebaseMessaging in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -166,8 +169,6 @@
 				63369C0D2FA933AE002BDFFC /* Resources */,
 				63OCPUSH0011000002BDFFC0 /* Embed Foundation Extensions */,
 				63OCVER001FCB5000002BDFFC /* Set marketing version from VERSION */,
-				63OCFIRESTRIP00102BDFFC /* Strip Firebase config from Debug and Lab */,
-				63OCFIRESCRIPT00102BDFFC /* Upload Crashlytics dSYMs */,
 			);
 			buildRules = (
 			);
@@ -180,11 +181,6 @@
 			name = "OpenCode Mobile";
 			packageProductDependencies = (
 				63OC00022FA93400002BDFFC /* Factory */,
-				63OCFIREPROD001002BDFFC /* FirebaseAnalyticsCore */,
-				63OCFIREPROD002002BDFFC /* FirebaseCrashlytics */,
-				63OCFIREPROD003002BDFFC /* FirebaseRemoteConfig */,
-				63OCFIREPROD004002BDFFC /* FirebaseAppCheck */,
-				63OCPUSH0017000002BDFFC0 /* FirebaseMessaging */,
 				OCK000000000000000000002 /* OpenCodeKit */,
 			);
 			productName = "OpenCode Mobile";
@@ -361,7 +357,6 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				63OC00012FA93400002BDFFC /* XCRemoteSwiftPackageReference "Factory" */,
-				63OCFIREPKG00100002BDFFC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 				OCK000000000000000000001 /* XCLocalSwiftPackageReference "../OpenCodeKit" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -448,50 +443,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "/bin/sh \"$SRCROOT/compile-opencode-markdown-core.sh\"\n";
-		};
-		63OCFIRESTRIP00102BDFFC /* Strip Firebase config from Debug and Lab */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
-			);
-			name = "Strip Firebase config from Debug and Lab";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "if [ \"${CONFIGURATION}\" = \"Debug\" ] || [ \"${CONFIGURATION}\" = \"Lab\" ]; then\n  rm -f \"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GoogleService-Info.plist\"\nfi\n";
-		};
-		63OCFIRESCRIPT00102BDFFC /* Upload Crashlytics dSYMs */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}",
-				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}",
-				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist",
-				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
-				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",
-			);
-			name = "Upload Crashlytics dSYMs";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 1;
-			shellPath = /bin/sh;
-			shellScript = "if [ \"${CONFIGURATION}\" != \"Release\" ]; then\n  exit 0\nfi\nif [ ! -f \"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GoogleService-Info.plist\" ]; then\n  echo \"warning: GoogleService-Info.plist missing; skipping Crashlytics dSYM upload.\"\n  exit 0\nfi\n\"${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run\"\n";
 		};
 		63OCPUSH0019000002BDFFC0 /* Set marketing version from VERSION */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -1170,14 +1121,6 @@
 				minimumVersion = 3.5.3;
 			};
 		};
-		63OCFIREPKG00100002BDFFC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 13.2.0;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -1186,35 +1129,10 @@
 			package = 63OC00012FA93400002BDFFC /* XCRemoteSwiftPackageReference "Factory" */;
 			productName = FactoryKit;
 		};
-		63OCFIREPROD001002BDFFC /* FirebaseAnalyticsCore */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 63OCFIREPKG00100002BDFFC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseAnalyticsCore;
-		};
-		63OCFIREPROD002002BDFFC /* FirebaseCrashlytics */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 63OCFIREPKG00100002BDFFC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseCrashlytics;
-		};
-		63OCFIREPROD003002BDFFC /* FirebaseRemoteConfig */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 63OCFIREPKG00100002BDFFC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseRemoteConfig;
-		};
-		63OCFIREPROD004002BDFFC /* FirebaseAppCheck */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 63OCFIREPKG00100002BDFFC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseAppCheck;
-		};
 		OCK000000000000000000002 /* OpenCodeKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = OCK000000000000000000001 /* XCLocalSwiftPackageReference "../OpenCodeKit" */;
 			productName = OpenCodeKit;
-		};
-		63OCPUSH0017000002BDFFC0 /* FirebaseMessaging */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 63OCFIREPKG00100002BDFFC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseMessaging;
 		};
 		63OCPUSH0015000002BDFFC0 /* OpenCodeKit */ = {
 			isa = XCSwiftPackageProductDependency;
