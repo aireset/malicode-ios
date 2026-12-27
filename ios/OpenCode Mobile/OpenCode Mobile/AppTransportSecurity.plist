@@ -26,7 +26,7 @@
 	<key>OpenCodePushRelayURL</key>
 	<string>$(PUSH_RELAY_URL)</string>
 	<key>OpenCodePushKeychainGroup</key>
-	<string>$(AppIdentifierPrefix)dev.opencode.mobile.push</string>
+	<string>$(AppIdentifierPrefix)br.com.grupomali.malicode.push</string>
 	<key>FirebaseAppDelegateProxyEnabled</key>
 	<false/>
 	<key>UIBackgroundModes</key>

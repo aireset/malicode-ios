@@ -600,7 +600,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -664,7 +664,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -721,7 +721,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -751,7 +751,7 @@
 				CODE_SIGN_ENTITLEMENTS = "OpenCode Mobile/OpenCode Mobile.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				ENABLE_PREVIEWS = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -776,7 +776,8 @@
 					"-framework",
 					OpenCodeMarkdownCore,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.opencode.mobile;
+				INFOPLIST_KEY_CFBundleDisplayName = MaliCode;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.grupomali.malicode;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PUSH_RELAY_URL = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -798,7 +799,7 @@
 				CODE_SIGN_ENTITLEMENTS = "OpenCode Mobile/OpenCode Mobile.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				ENABLE_PREVIEWS = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -823,7 +824,8 @@
 					"-framework",
 					OpenCodeMarkdownCore,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.opencode.mobile;
+				INFOPLIST_KEY_CFBundleDisplayName = MaliCode;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.grupomali.malicode;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PUSH_RELAY_URL = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -844,7 +846,7 @@
 				CODE_SIGN_ENTITLEMENTS = "OpenCode Mobile/OpenCode Mobile.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				ENABLE_PREVIEWS = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -869,7 +871,8 @@
 					"-framework",
 					OpenCodeMarkdownCore,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.opencode.mobile;
+				INFOPLIST_KEY_CFBundleDisplayName = MaliCode;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.grupomali.malicode;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PUSH_RELAY_URL = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -890,7 +893,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "dev.opencode.OpenCode-MobileTests";
@@ -912,7 +915,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "dev.opencode.OpenCode-MobileTests";
@@ -933,7 +936,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "dev.opencode.OpenCode-MobileTests";
@@ -954,7 +957,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "dev.opencode.OpenCode-MobileUITests";
@@ -974,7 +977,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "dev.opencode.OpenCode-MobileUITests";
@@ -994,7 +997,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "dev.opencode.OpenCode-MobileUITests";
@@ -1016,7 +1019,7 @@
 				CODE_SIGN_ENTITLEMENTS = "OpenCode Mobile Notifications/OpenCode Mobile Notifications.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "OpenCode Mobile Notifications Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "OpenCode Mobile Notifications";
@@ -1026,7 +1029,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.opencode.mobile.NotificationService;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.grupomali.malicode.NotificationService;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
@@ -1045,7 +1048,7 @@
 				CODE_SIGN_ENTITLEMENTS = "OpenCode Mobile Notifications/OpenCode Mobile Notifications.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "OpenCode Mobile Notifications Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "OpenCode Mobile Notifications";
@@ -1055,7 +1058,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.opencode.mobile.NotificationService;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.grupomali.malicode.NotificationService;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
@@ -1074,7 +1077,7 @@
 				CODE_SIGN_ENTITLEMENTS = "OpenCode Mobile Notifications/OpenCode Mobile Notifications.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 677MTXPXZZ;
+				DEVELOPMENT_TEAM = 3V4M2V36PY;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "OpenCode Mobile Notifications Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "OpenCode Mobile Notifications";
@@ -1084,7 +1087,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.opencode.mobile.NotificationService;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.grupomali.malicode.NotificationService;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;

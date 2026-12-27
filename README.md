@@ -1,3 +1,11 @@
+# MaliCode para iPhone
+
+Fork do [OpenCode Mobile](https://github.com/opencode-mobile/opencode-mobile) com a marca MaliCode, para conectar o iPhone a um servidor MaliCode. Mudanças deste fork: nome exibido, ícone, Bundle IDs e equipe Apple. O código continua sob a GPL-3.0; veja `LICENSE` e `NOTICE`. Não é um app oficial do opencode nem do OpenCode Mobile.
+
+O workflow `MaliCode iOS archive` gera um archive **sem assinatura**. A assinatura e o envio ao TestFlight acontecem fora deste repositório, que não guarda credenciais. O teste funcional é feito em iPhone, pelo TestFlight.
+
+---
+
 # Unofficial OpenCode Client
 
 > [!IMPORTANT]
