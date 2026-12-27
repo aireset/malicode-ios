@@ -78,6 +78,68 @@ class ArchiveTest(unittest.TestCase):
         self.assertEqual(self.archive.read_bytes(), before)
         self.verify("--build", "43", error="CFBundleVersion")
 
+    def test_firebase_check_accepts_the_product_and_ignores_unrelated_files(self):
+        (self.app / "FirebaseGuide.txt").touch()
+        (self.archive / "FirebaseDebug.bundle").mkdir()
+        (self.archive / "FirebaseDebug.bundle" / "Info.plist").touch()
+        self.verify("--reject-firebase-files")
+        self.pack()
+        self.verify("--reject-firebase-files", "--version", "1.2.3", "--build", "42")
+
+    def test_firebase_check_leaves_the_metadata_only_command_available(self):
+        (self.app / "GoogleService-Info.plist").write_bytes(b"private-example")
+        self.verify()
+        self.verify("--reject-firebase-files", error="Google service configuration")
+        self.pack()
+        self.verify()
+        self.verify("--reject-firebase-files", error="Google service configuration")
+
+    def test_firebase_check_finds_frameworks_without_directory_entries(self):
+        framework = self.app / "Frameworks" / "FirebaseAnalytics.framework"
+        framework.mkdir(parents=True)
+        (framework / "private-example").touch()
+        self.verify("--reject-firebase-files", error="Firebase framework")
+        self.pack()
+        before = self.archive.read_bytes()
+        self.verify("--reject-firebase-files", error="Firebase framework")
+        self.assertEqual(self.archive.read_bytes(), before)
+
+    def test_firebase_check_recognizes_framework_variants_and_library_names(self):
+        for name in ("FirebaseDemo.xcframework", "libFirebaseDemo.dylib", "libFirebaseDemo.a"):
+            with self.subTest(name=name):
+                library = self.app / name
+                library.touch()
+                self.verify("--reject-firebase-files", error="library")
+                library.unlink()
+
+    def test_firebase_check_distinguishes_the_app_from_adjacent_paths_in_a_zip(self):
+        self.pack([
+            ("Test archive.xcarchive/Products/Applications/Demo App.app.dSYM/FirebaseDemo.bundle/Info.plist", b""),
+            ("__MACOSX/Test archive.xcarchive/GoogleService-Info.plist", b""),
+        ])
+        self.verify("--reject-firebase-files")
+
+    def test_firebase_check_includes_nested_extension_resources(self):
+        resource = self.extension / "FIREBASE_Demo.bundle"
+        resource.mkdir()
+        (resource / "private-example").touch()
+        self.verify("--reject-firebase-files", error="resource bundle")
+        self.pack()
+        self.verify("--reject-firebase-files", error="resource bundle")
+
+    def test_firebase_check_does_not_follow_links_outside_the_app(self):
+        outside = self.archive.parent / "private-example"
+        outside.mkdir()
+        (outside / "GoogleService-Info.plist").touch()
+        (self.app / "Media").symlink_to(outside, target_is_directory=True)
+        self.verify("--reject-firebase-files")
+
+    def test_firebase_check_still_requires_matching_build_numbers(self):
+        self.write(self.extension, {**self.service, "CFBundleVersion": "43"})
+        self.verify("--reject-firebase-files", error="Notification CFBundleVersion")
+        self.pack()
+        self.verify("--reject-firebase-files", error="Notification CFBundleVersion")
+
     def test_zip_keeps_the_extension_checks(self):
         self.write(self.extension, {**self.service, "CFBundleVersion": "43"})
         self.pack()

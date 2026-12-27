@@ -48,3 +48,5 @@ find "$out/Build/Products/Release-iphonesimulator" \
 ```
 
 Confira se o primeiro `find` localiza o app e se o último não imprime resultados. A inspeção de arquivos complementa a conferência do grafo de pacotes, pois bibliotecas estáticas podem estar dentro do executável. Teste com dados fictícios e cancele a folha de compartilhamento. A verificação termina antes de assinar ou distribuir o app.
+
+Para conferir também o produto do workflow ou um arquivo de dispositivo local, use o [verificador de arquivos do app](ios-verificar-extensao.md) com `--reject-firebase-files`. Ele inclui as extensões e aceita o ZIP sem extrair o aplicativo.
