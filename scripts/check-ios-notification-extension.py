@@ -55,7 +55,34 @@ def read_info(bundle):
     return data
 
 
-def check(archive, app_id, version, build):
+def product_names(app):
+    if not isinstance(app, Path):
+        # ZIPs can omit directory entries. A framework may appear only as a parent in a file name.
+        for member in app.root.namelist():
+            if member.startswith(app.at):
+                yield from member[len(app.at):].split("/")
+        return
+
+    pending = [app]
+    while pending:
+        for child in pending.pop().iterdir():
+            yield child.name
+            if not child.is_symlink() and child.is_dir():
+                pending.append(child)
+
+
+def check_firebase_files(app):
+    for item in product_names(app):
+        name = item.lower()
+        if name == "googleservice-info.plist":
+            raise ArchiveError("Found a Google service configuration file in the app.")
+        if name.startswith(("firebase", "libfirebase")) and name.endswith(
+            (".framework", ".xcframework", ".bundle", ".dylib", ".a")
+        ):
+            raise ArchiveError("Found a Firebase framework, library or resource bundle in the app.")
+
+
+def check(archive, app_id, version, build, *, reject_firebase_files):
     if Path(archive.name).suffix != ".xcarchive" or is_link(archive) or not archive.is_dir():
         raise ArchiveError("Expected a local, unpacked .xcarchive directory.")
     apps = bundles(archive, ("Products", "Applications"), ".app")
@@ -90,8 +117,11 @@ def check(archive, app_id, version, build):
         if services[0].get(key) != value:
             raise ArchiveError(f"Notification {key} differs from the app.")
 
+    if reject_firebase_files:
+        check_firebase_files(apps[0])
 
-def check_zip(path, app_id, version, build):
+
+def check_zip(path, app_id, version, build, *, reject_firebase_files):
     if sys.version_info < (3, 9):
         raise ArchiveError("Reading a ZIP requires Python 3.9 or later.")
     if path.is_symlink() or not path.is_file():
@@ -104,7 +134,7 @@ def check_zip(path, app_id, version, build):
             roots = bundles(zipfile.Path(source), (), ".xcarchive")
             if len(roots) != 1:
                 raise ArchiveError("Expected exactly one .xcarchive at the root of the ZIP.")
-            check(roots[0], app_id, version, build)
+            check(roots[0], app_id, version, build, reject_firebase_files=reject_firebase_files)
     except (zipfile.BadZipFile, RuntimeError, EOFError, zlib.error):
         raise ArchiveError("Could not read the archive ZIP.") from None
 
@@ -115,12 +145,20 @@ def main():
     parser.add_argument("--app-id", default=APP_ID, help="Expected app bundle ID")
     parser.add_argument("--version", help="Expected marketing version (MAJOR.MINOR.PATCH)")
     parser.add_argument("--build", help="Expected numeric build number")
+    parser.add_argument(
+        "--reject-firebase-files",
+        action="store_true",
+        help="Also reject GoogleService-Info.plist and Firebase frameworks, libraries or bundles by name in the app",
+    )
     args = parser.parse_args()
     try:
         if not re.fullmatch(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+", args.app_id):
             raise ArchiveError("Expected an app bundle ID in reverse DNS notation.")
         verify = check_zip if args.archive.suffix.lower() == ".zip" else check
-        verify(args.archive, args.app_id, args.version, args.build)
+        verify(
+            args.archive, args.app_id, args.version, args.build,
+            reject_firebase_files=args.reject_firebase_files,
+        )
     except ArchiveError as error:
         print(error, file=sys.stderr)
         return 1
@@ -128,6 +166,8 @@ def main():
         print("Could not read the archive.", file=sys.stderr)
         return 1
     print("App and notification extension identifiers, version and build match.")
+    if args.reject_firebase_files:
+        print("No matching Firebase file names found in the app.")
     return 0
 
 

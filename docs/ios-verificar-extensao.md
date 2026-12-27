@@ -24,6 +24,24 @@ python3 -B scripts/check-ios-notification-extension.py 'MaliCode-unsigned.xcarch
 
 O ZIP deve conter um único diretório `.xcarchive` na raiz. A ferramenta recusa entradas com nomes repetidos e limita cada `Info.plist` lido no ZIP a 1 MiB. Ela lê os metadados do app e das extensões em memória. Nenhum executável é aberto ou extraído. Confira o commit da execução separadamente para saber que revisão produziu o arquivo.
 
+## Conferir os arquivos do Firebase antes de distribuir
+
+Para um build candidato do MaliCode, inclua `--reject-firebase-files` na conferência. O exemplo usa valores fictícios. Troque a versão e o número pelos da execução que produziu o ZIP.
+
+```sh
+python3 -B scripts/check-ios-notification-extension.py 'MaliCode-unsigned.xcarchive.zip' \
+  --version 1.2.3 --build 42 --reject-firebase-files
+```
+
+A mesma opção funciona sobre o diretório `.xcarchive`. Depois de validar os metadados, a ferramenta examina os nomes dentro do app, inclusive nas extensões. Há duas situações que interrompem a conferência.
+
+- Um arquivo chamado `GoogleService-Info.plist`.
+- Um nome que começa por `Firebase` ou `libFirebase` e termina em `.framework`, `.xcframework`, `.bundle`, `.dylib` ou `.a`. A comparação ignora a diferença entre maiúsculas e minúsculas.
+
+O comando indica a categoria encontrada sem mostrar o caminho nem ler o conteúdo desses itens. No ZIP ele consulta a lista de nomes. Na pasta local ele ignora o destino dos links simbólicos. Arquivos de símbolos fora do app ficam fora da conferência.
+
+Se encontrar uma dessas categorias, confira o commit e as dependências do build antes de prosseguir. Mesmo com o resultado limpo, confira o [grafo de pacotes e o alvo iOS](ios-sem-firebase.md). Uma biblioteca ligada estaticamente pode fazer parte do executável sem ter um arquivo próprio. Sem essa opção o comando continua verificando apenas os metadados.
+
 ## Examinar uma pasta local de teste
 
 Se o build do fork já estiver descompactado, informe o diretório `.xcarchive`. Os campos conferidos são os mesmos nos dois formatos.
