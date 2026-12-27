@@ -12831,379 +12831,379 @@
         "am" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ክፈት"
+            "value" : "MaliCode ክፈት"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "فتح قفل OpenCode Mobile"
+            "value" : "فتح قفل MaliCode"
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile kilidini açın"
+            "value" : "MaliCode kilidini açın"
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отключване на OpenCode Mobile"
+            "value" : "Отключване на MaliCode"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile আনলক করুন"
+            "value" : "MaliCode আনলক করুন"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otključaj OpenCode Mobile"
+            "value" : "Otključaj MaliCode"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desbloqueja OpenCode Mobile"
+            "value" : "Desbloqueja MaliCode"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odemknout OpenCode Mobile"
+            "value" : "Odemknout MaliCode"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lås OpenCode Mobile op"
+            "value" : "Lås MaliCode op"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile entsperren"
+            "value" : "MaliCode entsperren"
           }
         },
         "dv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile އަންލޮކްކުރޭ"
+            "value" : "MaliCode އަންލޮކްކުރޭ"
           }
         },
         "dz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ཁ་ཕྱེ།"
+            "value" : "MaliCode ཁ་ཕྱེ།"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ξεκλείδωμα του OpenCode Mobile"
+            "value" : "Ξεκλείδωμα του MaliCode"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Unlock OpenCode Mobile"
+            "value" : "Unlock MaliCode"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desbloquear OpenCode Mobile"
+            "value" : "Desbloquear MaliCode"
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ava OpenCode Mobile"
+            "value" : "Ava MaliCode"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "باز کردن قفل OpenCode Mobile"
+            "value" : "باز کردن قفل MaliCode"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaa OpenCode Mobile"
+            "value" : "Avaa MaliCode"
           }
         },
         "fo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lat OpenCode Mobile upp"
+            "value" : "Lat MaliCode upp"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Déverrouiller OpenCode Mobile"
+            "value" : "Déverrouiller MaliCode"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ביטול נעילת OpenCode Mobile"
+            "value" : "ביטול נעילת MaliCode"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile अनलॉक करें"
+            "value" : "MaliCode अनलॉक करें"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otključaj OpenCode Mobile"
+            "value" : "Otključaj MaliCode"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile feloldása"
+            "value" : "MaliCode feloldása"
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ապակողպել OpenCode Mobile-ը"
+            "value" : "Ապակողպել MaliCode-ը"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buka kunci OpenCode Mobile"
+            "value" : "Buka kunci MaliCode"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opna OpenCode Mobile"
+            "value" : "Opna MaliCode"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sblocca OpenCode Mobile"
+            "value" : "Sblocca MaliCode"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobileのロックを解除"
+            "value" : "MaliCodeのロックを解除"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile-ის განბლოკვა"
+            "value" : "MaliCode-ის განბლოკვა"
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ដោះសោ OpenCode Mobile"
+            "value" : "ដោះសោ MaliCode"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile 잠금 해제"
+            "value" : "MaliCode 잠금 해제"
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ປົດລັອກ OpenCode Mobile"
+            "value" : "ປົດລັອກ MaliCode"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atrakinti OpenCode Mobile"
+            "value" : "Atrakinti MaliCode"
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atbloķēt OpenCode Mobile"
+            "value" : "Atbloķēt MaliCode"
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отклучете го OpenCode Mobile"
+            "value" : "Отклучете го MaliCode"
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile-ийн түгжээг тайлах"
+            "value" : "MaliCode-ийн түгжээг тайлах"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buka kunci OpenCode Mobile"
+            "value" : "Buka kunci MaliCode"
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ကို လော့ခ်ဖွင့်ပါ"
+            "value" : "MaliCode ကို လော့ခ်ဖွင့်ပါ"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lås opp OpenCode Mobile"
+            "value" : "Lås opp MaliCode"
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile अनलक गर्नुहोस्"
+            "value" : "MaliCode अनलक गर्नुहोस्"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ontgrendelen"
+            "value" : "MaliCode ontgrendelen"
           }
         },
         "pa-Arab" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile کھولو"
+            "value" : "MaliCode کھولو"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odblokuj OpenCode Mobile"
+            "value" : "Odblokuj MaliCode"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desbloquear OpenCode Mobile"
+            "value" : "Desbloquear MaliCode"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deblochează OpenCode Mobile"
+            "value" : "Deblochează MaliCode"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разблокировать OpenCode Mobile"
+            "value" : "Разблокировать MaliCode"
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile අගුළු හරින්න"
+            "value" : "MaliCode අගුළු හරින්න"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odomknúť OpenCode Mobile"
+            "value" : "Odomknúť MaliCode"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odklenite OpenCode Mobile"
+            "value" : "Odklenite MaliCode"
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zhblloko OpenCode Mobile"
+            "value" : "Zhblloko MaliCode"
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Откључај OpenCode Mobile"
+            "value" : "Откључај MaliCode"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lås upp OpenCode Mobile"
+            "value" : "Lås upp MaliCode"
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Қулфи OpenCode Mobile-ро кушоед"
+            "value" : "Қулфи MaliCode-ро кушоед"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ปลดล็อก OpenCode Mobile"
+            "value" : "ปลดล็อก MaliCode"
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile-i aç"
+            "value" : "MaliCode-i aç"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile kilidini aç"
+            "value" : "MaliCode kilidini aç"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Розблокувати OpenCode Mobile"
+            "value" : "Розблокувати MaliCode"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ان لاک کریں"
+            "value" : "MaliCode ان لاک کریں"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile qulfini ochish"
+            "value" : "MaliCode qulfini ochish"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mở khóa OpenCode Mobile"
+            "value" : "Mở khóa MaliCode"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "解锁 OpenCode Mobile"
+            "value" : "解锁 MaliCode"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "解鎖 OpenCode Mobile"
+            "value" : "解鎖 MaliCode"
           }
         }
       }
@@ -164708,379 +164708,379 @@
         "am" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile በልማት ኮምፒውተርዎ ላይ በሚሰራ opencode አገልጋይ ላይ ክፍለ ጊዜዎችን ይቆጣጠራል።"
+            "value" : "MaliCode በልማት ኮምፒውተርዎ ላይ በሚሰራ opencode አገልጋይ ላይ ክፍለ ጊዜዎችን ይቆጣጠራል።"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يتحكم OpenCode Mobile في الجلسات على خادم opencode يعمل على جهاز التطوير الخاص بك."
+            "value" : "يتحكم MaliCode في الجلسات على خادم opencode يعمل على جهاز التطوير الخاص بك."
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile kompüterinizdə işləyən opencode serverindəki sessiyaları idarə edir."
+            "value" : "MaliCode kompüterinizdə işləyən opencode serverindəki sessiyaları idarə edir."
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile управлява сесии на opencode сървър, който работи на вашия компютър за разработка."
+            "value" : "MaliCode управлява сесии на opencode сървър, който работи на вашия компютър за разработка."
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile আপনার ডেভেলপমেন্ট মেশিনে চলা opencode সার্ভারের সেশন নিয়ন্ত্রণ করে।"
+            "value" : "MaliCode আপনার ডেভেলপমেন্ট মেশিনে চলা opencode সার্ভারের সেশন নিয়ন্ত্রণ করে।"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile upravlja sesijama na opencode serveru koji radi na tvom razvojnom računaru."
+            "value" : "MaliCode upravlja sesijama na opencode serveru koji radi na tvom razvojnom računaru."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile controla sessions en un servidor opencode que s'executa a la teva màquina de desenvolupament."
+            "value" : "MaliCode controla sessions en un servidor opencode que s'executa a la teva màquina de desenvolupament."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ovládá relace na serveru opencode běžícím na vašem vývojovém počítači."
+            "value" : "MaliCode ovládá relace na serveru opencode běžícím na vašem vývojovém počítači."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile styrer sessioner på en opencode-server, der kører på din udviklingsmaskine."
+            "value" : "MaliCode styrer sessioner på en opencode-server, der kører på din udviklingsmaskine."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile steuert Sitzungen auf einem opencode-Server, der auf deinem Entwicklungsrechner läuft."
+            "value" : "MaliCode steuert Sitzungen auf einem opencode-Server, der auf deinem Entwicklungsrechner läuft."
           }
         },
         "dv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile އިން ކޮންޓްރޯލްކުރަނީ، ތިބާގެ ޑިވެލޮޕްމަންޓް މެޝިނުގައި ދުވާ opencode ސަރވަރެއްގައިވާ ސެޝަންތައް."
+            "value" : "MaliCode އިން ކޮންޓްރޯލްކުރަނީ، ތިބާގެ ޑިވެލޮޕްމަންޓް މެޝިނުގައި ދުވާ opencode ސަރވަރެއްގައިވާ ސެޝަންތައް."
           }
         },
         "dz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile གིས་ཁྱོད་ཀྱི་ཡར་འཕེལ་འཕྲུལ་ཆས་གུ་གཡོག་བཀོལ་དོ་པའི་ opencode སར་བར་གྱི་ལཱ་ཡུན་ཚུ་ཚད་འཛིན་འབདཝ་ཨིན།"
+            "value" : "MaliCode གིས་ཁྱོད་ཀྱི་ཡར་འཕེལ་འཕྲུལ་ཆས་གུ་གཡོག་བཀོལ་དོ་པའི་ opencode སར་བར་གྱི་ལཱ་ཡུན་ཚུ་ཚད་འཛིན་འབདཝ་ཨིན།"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το OpenCode Mobile ελέγχει συνεδρίες σε έναν διακομιστή opencode που τρέχει στον υπολογιστή ανάπτυξής σας."
+            "value" : "Το MaliCode ελέγχει συνεδρίες σε έναν διακομιστή opencode που τρέχει στον υπολογιστή ανάπτυξής σας."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile controls sessions on an opencode server running on your development machine."
+            "value" : "MaliCode controls sessions on an opencode server running on your development machine."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile controla sesiones en un servidor opencode que se ejecuta en tu equipo de desarrollo."
+            "value" : "MaliCode controla sesiones en un servidor opencode que se ejecuta en tu equipo de desarrollo."
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile juhib seansse opencode serveris, mis töötab sinu arendusarvutis."
+            "value" : "MaliCode juhib seansse opencode serveris, mis töötab sinu arendusarvutis."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile جلسات را روی یک سرور opencode کنترل می‌کند که روی رایانهٔ توسعهٔ شما اجرا می‌شود."
+            "value" : "MaliCode جلسات را روی یک سرور opencode کنترل می‌کند که روی رایانهٔ توسعهٔ شما اجرا می‌شود."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ohjaa istuntoja kehityskoneellasi toimivalla opencode-palvelimella."
+            "value" : "MaliCode ohjaa istuntoja kehityskoneellasi toimivalla opencode-palvelimella."
           }
         },
         "fo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile stýrir setum á einum opencode ambætara, sum rekur á tølvuni hjá tær."
+            "value" : "MaliCode stýrir setum á einum opencode ambætara, sum rekur á tølvuni hjá tær."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile pilote les sessions d’un serveur opencode exécuté sur votre machine de développement."
+            "value" : "MaliCode pilote les sessions d’un serveur opencode exécuté sur votre machine de développement."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile שולטת בהפעלות בשרת opencode שרץ במחשב הפיתוח שלך."
+            "value" : "MaliCode שולטת בהפעלות בשרת opencode שרץ במחשב הפיתוח שלך."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile आपकी डेवलपमेंट मशीन पर चल रहे opencode सर्वर के सेशन को कंट्रोल करता है।"
+            "value" : "MaliCode आपकी डेवलपमेंट मशीन पर चल रहे opencode सर्वर के सेशन को कंट्रोल करता है।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile upravlja sesijama na opencode poslužitelju koji radi na tvom razvojnom računalu."
+            "value" : "MaliCode upravlja sesijama na opencode poslužitelju koji radi na tvom razvojnom računalu."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Az OpenCode Mobile a fejlesztői gépeden futó opencode kiszolgáló munkameneteit vezérli."
+            "value" : "Az MaliCode a fejlesztői gépeden futó opencode kiszolgáló munkameneteit vezérli."
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile-ը կառավարում է ձեր համակարգչում աշխատող opencode սերվերի նիստերը։"
+            "value" : "MaliCode-ը կառավարում է ձեր համակարգչում աշխատող opencode սերվերի նիստերը։"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile mengendalikan sesi di server opencode yang berjalan di mesin pengembangan Anda."
+            "value" : "MaliCode mengendalikan sesi di server opencode yang berjalan di mesin pengembangan Anda."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile stjórnar lotum á opencode netþjóni sem keyrir á þróunartölvunni þinni."
+            "value" : "MaliCode stjórnar lotum á opencode netþjóni sem keyrir á þróunartölvunni þinni."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile controlla le sessioni su un server opencode in esecuzione sul tuo computer di sviluppo."
+            "value" : "MaliCode controlla le sessioni su un server opencode in esecuzione sul tuo computer di sviluppo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobileは、開発マシンで動作しているopencodeサーバー上のセッションを操作します。"
+            "value" : "MaliCodeは、開発マシンで動作しているopencodeサーバー上のセッションを操作します。"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile მართავს სესიებს opencode სერვერზე, რომელიც თქვენს სამუშაო კომპიუტერზე მუშაობს."
+            "value" : "MaliCode მართავს სესიებს opencode სერვერზე, რომელიც თქვენს სამუშაო კომპიუტერზე მუშაობს."
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile គ្រប់គ្រងសម័យនៅលើម៉ាស៊ីនមេ opencode ដែលដំណើរការលើម៉ាស៊ីនអភិវឌ្ឍន៍របស់អ្នក។"
+            "value" : "MaliCode គ្រប់គ្រងសម័យនៅលើម៉ាស៊ីនមេ opencode ដែលដំណើរការលើម៉ាស៊ីនអភិវឌ្ឍន៍របស់អ្នក។"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile은 개발 컴퓨터에서 실행 중인 opencode 서버의 세션을 제어해요."
+            "value" : "MaliCode은 개발 컴퓨터에서 실행 중인 opencode 서버의 세션을 제어해요."
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ຄວບຄຸມເຊດຊັນຢູ່ເຊີບເວີ opencode ທີ່ແລ່ນຢູ່ເຄື່ອງພັດທະນາຂອງທ່ານ."
+            "value" : "MaliCode ຄວບຄຸມເຊດຊັນຢູ່ເຊີບເວີ opencode ທີ່ແລ່ນຢູ່ເຄື່ອງພັດທະນາຂອງທ່ານ."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile valdo sesijas opencode serveryje, veikiančiame jūsų kūrimo kompiuteryje."
+            "value" : "MaliCode valdo sesijas opencode serveryje, veikiančiame jūsų kūrimo kompiuteryje."
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile vada sesijas opencode serverī, kas darbojas tavā izstrādes datorā."
+            "value" : "MaliCode vada sesijas opencode serverī, kas darbojas tavā izstrādes datorā."
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile управува со сесии на opencode сервер што работи на вашиот развоен компјутер."
+            "value" : "MaliCode управува со сесии на opencode сервер што работи на вашиот развоен компјутер."
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile нь таны хөгжүүлэлтийн компьютер дээр ажиллаж буй opencode сервер дэх сессүүдийг удирдана."
+            "value" : "MaliCode нь таны хөгжүүлэлтийн компьютер дээр ажиллаж буй opencode сервер дэх сессүүдийг удирдана."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile mengawal sesi pada pelayan opencode yang berjalan di mesin pembangunan anda."
+            "value" : "MaliCode mengawal sesi pada pelayan opencode yang berjalan di mesin pembangunan anda."
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile သည် သင့်ဖွံ့ဖြိုးရေးစက်ပေါ်တွင် လည်ပတ်နေသော opencode ဆာဗာရှိ ဆက်ရှင်များကို ထိန်းချုပ်သည်။"
+            "value" : "MaliCode သည် သင့်ဖွံ့ဖြိုးရေးစက်ပေါ်တွင် လည်ပတ်နေသော opencode ဆာဗာရှိ ဆက်ရှင်များကို ထိန်းချုပ်သည်။"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile styrer sesjoner på en opencode-server som kjører på utviklingsmaskinen din."
+            "value" : "MaliCode styrer sesjoner på en opencode-server som kjører på utviklingsmaskinen din."
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ले तपाईंको डेभलपमेन्ट मेसिनमा चलिरहेको opencode सर्भरका सत्रहरू नियन्त्रण गर्छ।"
+            "value" : "MaliCode ले तपाईंको डेभलपमेन्ट मेसिनमा चलिरहेको opencode सर्भरका सत्रहरू नियन्त्रण गर्छ।"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile bestuurt sessies op een opencode-server die op je ontwikkelmachine draait."
+            "value" : "MaliCode bestuurt sessies op een opencode-server die op je ontwikkelmachine draait."
           }
         },
         "pa-Arab" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile تہاڈی ڈویلپمنٹ مشین تے چلدے opencode سرور دے سیشن کنٹرول کردی اے۔"
+            "value" : "MaliCode تہاڈی ڈویلپمنٹ مشین تے چلدے opencode سرور دے سیشن کنٹرول کردی اے۔"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile steruje sesjami na serwerze opencode działającym na Twoim komputerze deweloperskim."
+            "value" : "MaliCode steruje sesjami na serwerze opencode działającym na Twoim komputerze deweloperskim."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O OpenCode Mobile controla sessões em um servidor opencode executado na sua máquina de desenvolvimento."
+            "value" : "O MaliCode controla sessões em um servidor opencode executado na sua máquina de desenvolvimento."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile controlează sesiuni pe un server opencode care rulează pe computerul tău de dezvoltare."
+            "value" : "MaliCode controlează sesiuni pe un server opencode care rulează pe computerul tău de dezvoltare."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile управляет сессиями на сервере opencode, запущенном на вашем компьютере для разработки."
+            "value" : "MaliCode управляет сессиями на сервере opencode, запущенном на вашем компьютере для разработки."
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile මඟින් ඔබේ සංවර්ධන යන්ත්‍රයේ ධාවනය වන opencode සේවාදායකයක සැසි පාලනය කරයි."
+            "value" : "MaliCode මඟින් ඔබේ සංවර්ධන යන්ත්‍රයේ ධාවනය වන opencode සේවාදායකයක සැසි පාලනය කරයි."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ovláda relácie na serveri opencode, ktorý beží na vašom vývojovom počítači."
+            "value" : "MaliCode ovláda relácie na serveri opencode, ktorý beží na vašom vývojovom počítači."
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile upravlja seje na strežniku opencode, ki teče na vašem razvojnem računalniku."
+            "value" : "MaliCode upravlja seje na strežniku opencode, ki teče na vašem razvojnem računalniku."
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile kontrollon sesionet në një server opencode që punon në kompjuterin tënd të zhvillimit."
+            "value" : "MaliCode kontrollon sesionet në një server opencode që punon në kompjuterin tënd të zhvillimit."
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile управља сесијама на opencode серверу који ради на вашем развојном рачунару."
+            "value" : "MaliCode управља сесијама на opencode серверу који ради на вашем развојном рачунару."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile styr sessioner på en opencode-server som körs på din utvecklingsdator."
+            "value" : "MaliCode styr sessioner på en opencode-server som körs på din utvecklingsdator."
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile сессияҳоро дар сервери opencode, ки дар компютери барномасозии шумо кор мекунад, идора мекунад."
+            "value" : "MaliCode сессияҳоро дар сервери opencode, ки дар компютери барномасозии шумо кор мекунад, идора мекунад."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ควบคุมเซสชันบนเซิร์ฟเวอร์ opencode ที่รันอยู่บนเครื่องพัฒนาของคุณ"
+            "value" : "MaliCode ควบคุมเซสชันบนเซิร์ฟเวอร์ opencode ที่รันอยู่บนเครื่องพัฒนาของคุณ"
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile işläp ýetişdirme kompýuteriňizde işleýän opencode serwerindäki sessiýalary dolandyrýar."
+            "value" : "MaliCode işläp ýetişdirme kompýuteriňizde işleýän opencode serwerindäki sessiýalary dolandyrýar."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile, geliştirme makinende çalışan bir opencode sunucusundaki oturumları yönetir."
+            "value" : "MaliCode, geliştirme makinende çalışan bir opencode sunucusundaki oturumları yönetir."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile керує сесіями на сервері opencode, що працює на вашому комп'ютері для розробки."
+            "value" : "MaliCode керує сесіями на сервері opencode, що працює на вашому комп'ютері для розробки."
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile آپ کی ڈویلپمنٹ مشین پر چلنے والے opencode سرور کے سیشنز کو کنٹرول کرتی ہے۔"
+            "value" : "MaliCode آپ کی ڈویلپمنٹ مشین پر چلنے والے opencode سرور کے سیشنز کو کنٹرول کرتی ہے۔"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile dasturlash kompyuteringizda ishlayotgan opencode serveridagi seanslarni boshqaradi."
+            "value" : "MaliCode dasturlash kompyuteringizda ishlayotgan opencode serveridagi seanslarni boshqaradi."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile điều khiển các phiên trên máy chủ opencode đang chạy trên máy phát triển của bạn."
+            "value" : "MaliCode điều khiển các phiên trên máy chủ opencode đang chạy trên máy phát triển của bạn."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile 用来控制运行在你开发电脑上的 opencode 服务器中的会话。"
+            "value" : "MaliCode 用来控制运行在你开发电脑上的 opencode 服务器中的会话。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile 可控制在你開發機器上執行的 opencode 伺服器中的工作階段。"
+            "value" : "MaliCode 可控制在你開發機器上執行的 opencode 伺服器中的工作階段。"
           }
         }
       }
@@ -331877,379 +331877,379 @@
         "am" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ለopencode ክፍለ ጊዜዎች ቤተኛ ደንበኛ ነው — በሂደት ላይ ያለ ሥራ። የOpenCode ይፋዊ ምርት አይደለም።"
+            "value" : "MaliCode ለopencode ክፍለ ጊዜዎች ቤተኛ ደንበኛ ነው — በሂደት ላይ ያለ ሥራ። የOpenCode ይፋዊ ምርት አይደለም።"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile عميل أصلي لجلسات opencode، وما زال قيد التطوير. وهو ليس منتجًا رسميًا من OpenCode."
+            "value" : "MaliCode عميل أصلي لجلسات opencode، وما زال قيد التطوير. وهو ليس منتجًا رسميًا من OpenCode."
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile opencode sessiyaları üçün nativ klientdir — hazırlanma mərhələsindədir. Bu, rəsmi OpenCode məhsulu deyil."
+            "value" : "MaliCode opencode sessiyaları üçün nativ klientdir — hazırlanma mərhələsindədir. Bu, rəsmi OpenCode məhsulu deyil."
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile е роден клиент за opencode сесии — в процес на разработка. Не е официален продукт на OpenCode."
+            "value" : "MaliCode е роден клиент за opencode сесии — в процес на разработка. Не е официален продукт на OpenCode."
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile হলো opencode সেশনের জন্য একটি নেটিভ ক্লায়েন্ট — কাজ চলছে। এটি OpenCode-এর অফিসিয়াল পণ্য নয়।"
+            "value" : "MaliCode হলো opencode সেশনের জন্য একটি নেটিভ ক্লায়েন্ট — কাজ চলছে। এটি OpenCode-এর অফিসিয়াল পণ্য নয়।"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je nativni klijent za opencode sesije — u izradi. Nije zvanični OpenCode proizvod."
+            "value" : "MaliCode je nativni klijent za opencode sesije — u izradi. Nije zvanični OpenCode proizvod."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile és un client natiu per a sessions d'opencode — en desenvolupament. No és un producte oficial d'OpenCode."
+            "value" : "MaliCode és un client natiu per a sessions d'opencode — en desenvolupament. No és un producte oficial d'OpenCode."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je nativní klient pro relace opencode – stále se vyvíjí. Není to oficiální produkt OpenCode."
+            "value" : "MaliCode je nativní klient pro relace opencode – stále se vyvíjí. Není to oficiální produkt OpenCode."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile er en native klient til opencode-sessioner – under udvikling. Det er ikke et officielt OpenCode-produkt."
+            "value" : "MaliCode er en native klient til opencode-sessioner – under udvikling. Det er ikke et officielt OpenCode-produkt."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ist ein nativer Client für opencode-Sitzungen – in Entwicklung. Es ist kein offizielles OpenCode-Produkt."
+            "value" : "MaliCode ist ein nativer Client für opencode-Sitzungen – in Entwicklung. Es ist kein offizielles OpenCode-Produkt."
           }
         },
         "dv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile އަކީ opencode ސެޝަންތަކަށް ހަދާފައިވާ ނޭޓިވް ކްލައިންޓެއް — އަދި މަސައްކަތް ކުރަމުންދަނީ. މިއީ OpenCode ގެ ރަސްމީ ޕްރޮޑަކްޓެއް ނޫން."
+            "value" : "MaliCode އަކީ opencode ސެޝަންތަކަށް ހަދާފައިވާ ނޭޓިވް ކްލައިންޓެއް — އަދި މަސައްކަތް ކުރަމުންދަނީ. މިއީ OpenCode ގެ ރަސްމީ ޕްރޮޑަކްޓެއް ނޫން."
           }
         },
         "dz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile འདི་ opencode ལཱ་ཡུན་ཚུ་གི་ཆེད་དུ་བཟོ་བའི་ས་སྐྱེས་མཁོ་སྤྱོད་པ་ཅིག་ཨིནམ་དང་ ད་ལྟོ་བཟོ་བཞིན་ཡོད། འདི་ OpenCode གི་གཞུང་འབྲེལ་ཐོན་རྫས་མེན།"
+            "value" : "MaliCode འདི་ opencode ལཱ་ཡུན་ཚུ་གི་ཆེད་དུ་བཟོ་བའི་ས་སྐྱེས་མཁོ་སྤྱོད་པ་ཅིག་ཨིནམ་དང་ ད་ལྟོ་བཟོ་བཞིན་ཡོད། འདི་ OpenCode གི་གཞུང་འབྲེལ་ཐོན་རྫས་མེན།"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το OpenCode Mobile είναι μια εγγενής εφαρμογή-πελάτης για συνεδρίες opencode — υπό ανάπτυξη. Δεν είναι επίσημο προϊόν του OpenCode."
+            "value" : "Το MaliCode είναι μια εγγενής εφαρμογή-πελάτης για συνεδρίες opencode — υπό ανάπτυξη. Δεν είναι επίσημο προϊόν του OpenCode."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile is a native client for opencode sessions — work in progress. It is not an official OpenCode product."
+            "value" : "MaliCode is a native client for opencode sessions — work in progress. It is not an official OpenCode product."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile es un cliente nativo para sesiones de opencode, en desarrollo. No es un producto oficial de OpenCode."
+            "value" : "MaliCode es un cliente nativo para sesiones de opencode, en desarrollo. No es un producto oficial de OpenCode."
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile on opencode'i seansside natiivne klient – töö on pooleli. See ei ole ametlik OpenCode'i toode."
+            "value" : "MaliCode on opencode'i seansside natiivne klient – töö on pooleli. See ei ole ametlik OpenCode'i toode."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile یک کلاینت بومی برای جلسات opencode است و هنوز در حال توسعه است. این برنامه محصول رسمی OpenCode نیست."
+            "value" : "MaliCode یک کلاینت بومی برای جلسات opencode است و هنوز در حال توسعه است. این برنامه محصول رسمی OpenCode نیست."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile on natiivi asiakas opencode-istunnoille – työn alla. Se ei ole virallinen OpenCode-tuote."
+            "value" : "MaliCode on natiivi asiakas opencode-istunnoille – työn alla. Se ei ole virallinen OpenCode-tuote."
           }
         },
         "fo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile er ein native kundi fyri opencode-setur – arbeiðið er enn í gongd. Hetta er ikki ein offisiell OpenCode vøra."
+            "value" : "MaliCode er ein native kundi fyri opencode-setur – arbeiðið er enn í gongd. Hetta er ikki ein offisiell OpenCode vøra."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile est un client natif pour les sessions opencode — en cours de développement. Ce n’est pas un produit officiel d’OpenCode."
+            "value" : "MaliCode est un client natif pour les sessions opencode — en cours de développement. Ce n’est pas un produit officiel d’OpenCode."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile הוא לקוח נייטיב להפעלות opencode — עדיין בפיתוח. זה אינו מוצר רשמי של OpenCode."
+            "value" : "MaliCode הוא לקוח נייטיב להפעלות opencode — עדיין בפיתוח. זה אינו מוצר רשמי של OpenCode."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile, opencode सेशन के लिए एक नेटिव क्लाइंट है — काम जारी है। यह OpenCode का आधिकारिक प्रोडक्ट नहीं है।"
+            "value" : "MaliCode, opencode सेशन के लिए एक नेटिव क्लाइंट है — काम जारी है। यह OpenCode का आधिकारिक प्रोडक्ट नहीं है।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je nativni klijent za opencode sesije – u izradi. Nije službeni OpenCode proizvod."
+            "value" : "MaliCode je nativni klijent za opencode sesije – u izradi. Nije službeni OpenCode proizvod."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Az OpenCode Mobile egy natív kliens opencode munkamenetekhez – folyamatban lévő fejlesztés. Nem hivatalos OpenCode termék."
+            "value" : "Az MaliCode egy natív kliens opencode munkamenetekhez – folyamatban lévő fejlesztés. Nem hivatalos OpenCode termék."
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile-ը opencode նիստերի համար նախատեսված հավելված է, որը դեռ մշակման փուլում է։ Այն OpenCode-ի պաշտոնական արտադրանք չէ։"
+            "value" : "MaliCode-ը opencode նիստերի համար նախատեսված հավելված է, որը դեռ մշակման փուլում է։ Այն OpenCode-ի պաշտոնական արտադրանք չէ։"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile adalah klien native untuk sesi opencode — masih dalam pengembangan. Ini bukan produk resmi OpenCode."
+            "value" : "MaliCode adalah klien native untuk sesi opencode — masih dalam pengembangan. Ini bukan produk resmi OpenCode."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile er natífur biðlari fyrir opencode lotur — í vinnslu. Þetta er ekki opinber OpenCode vara."
+            "value" : "MaliCode er natífur biðlari fyrir opencode lotur — í vinnslu. Þetta er ekki opinber OpenCode vara."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile è un client nativo per le sessioni opencode, in sviluppo. Non è un prodotto ufficiale di OpenCode."
+            "value" : "MaliCode è un client nativo per le sessioni opencode, in sviluppo. Non è un prodotto ufficiale di OpenCode."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobileはopencodeセッション用のネイティブクライアントです（開発中）。OpenCodeの公式製品ではありません。"
+            "value" : "MaliCodeはopencodeセッション用のネイティブクライアントです（開発中）。OpenCodeの公式製品ではありません。"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile არის opencode-ის სესიების ნატიური კლიენტი — დამუშავების პროცესშია. ის არ არის OpenCode-ის ოფიციალური პროდუქტი."
+            "value" : "MaliCode არის opencode-ის სესიების ნატიური კლიენტი — დამუშავების პროცესშია. ის არ არის OpenCode-ის ოფიციალური პროდუქტი."
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile គឺជាកម្មវិធីដើមសម្រាប់សម័យ opencode — កំពុងអភិវឌ្ឍ។ វាមិនមែនជាផលិតផលផ្លូវការរបស់ OpenCode ទេ។"
+            "value" : "MaliCode គឺជាកម្មវិធីដើមសម្រាប់សម័យ opencode — កំពុងអភិវឌ្ឍ។ វាមិនមែនជាផលិតផលផ្លូវការរបស់ OpenCode ទេ។"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile은 opencode 세션용 네이티브 클라이언트이며 아직 개발 중이에요. OpenCode의 공식 제품이 아니에요."
+            "value" : "MaliCode은 opencode 세션용 네이티브 클라이언트이며 아직 개발 중이에요. OpenCode의 공식 제품이 아니에요."
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ເປັນແອັບເນທີບຂອງເຊດຊັນ opencode — ກຳລັງພັດທະນາຢູ່. ບໍ່ແມ່ນຜະລິດຕະພັນຢ່າງເປັນທາງການຂອງ OpenCode."
+            "value" : "MaliCode ເປັນແອັບເນທີບຂອງເຊດຊັນ opencode — ກຳລັງພັດທະນາຢູ່. ບໍ່ແມ່ນຜະລິດຕະພັນຢ່າງເປັນທາງການຂອງ OpenCode."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile yra savoji opencode sesijų programėlė – kuriama toliau. Tai nėra oficialus OpenCode produktas."
+            "value" : "MaliCode yra savoji opencode sesijų programėlė – kuriama toliau. Tai nėra oficialus OpenCode produktas."
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ir natīvs opencode sesiju klients — darbs vēl turpinās. Tas nav oficiāls OpenCode produkts."
+            "value" : "MaliCode ir natīvs opencode sesiju klients — darbs vēl turpinās. Tas nav oficiāls OpenCode produkts."
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile е нативен клиент за opencode сесии — во изработка. Не е официјален производ на OpenCode."
+            "value" : "MaliCode е нативен клиент за opencode сесии — во изработка. Не е официјален производ на OpenCode."
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile нь opencode сессүүдэд зориулсан натив клиент бөгөөд хөгжүүлэлт нь үргэлжилж байна. Энэ нь OpenCode-ийн албан ёсны бүтээгдэхүүн биш."
+            "value" : "MaliCode нь opencode сессүүдэд зориулсан натив клиент бөгөөд хөгжүүлэлт нь үргэлжилж байна. Энэ нь OpenCode-ийн албан ёсны бүтээгдэхүүн биш."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ialah klien natif untuk sesi opencode — masih dalam pembangunan. Ia bukan produk rasmi OpenCode."
+            "value" : "MaliCode ialah klien natif untuk sesi opencode — masih dalam pembangunan. Ia bukan produk rasmi OpenCode."
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile သည် opencode ဆက်ရှင်များအတွက် native client ဖြစ်ပြီး ဆက်လက်ဖန်တီးနေဆဲဖြစ်သည်။ OpenCode ၏ တရားဝင်ထုတ်ကုန် မဟုတ်ပါ။"
+            "value" : "MaliCode သည် opencode ဆက်ရှင်များအတွက် native client ဖြစ်ပြီး ဆက်လက်ဖန်တီးနေဆဲဖြစ်သည်။ OpenCode ၏ တရားဝင်ထုတ်ကုန် မဟုတ်ပါ။"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile er en nativ klient for opencode-sesjoner – under utvikling. Det er ikke et offisielt OpenCode-produkt."
+            "value" : "MaliCode er en nativ klient for opencode-sesjoner – under utvikling. Det er ikke et offisielt OpenCode-produkt."
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile opencode सत्रहरूका लागि नेटिभ क्लाइन्ट हो — काम जारी छ। यो OpenCode को आधिकारिक उत्पादन होइन।"
+            "value" : "MaliCode opencode सत्रहरूका लागि नेटिभ क्लाइन्ट हो — काम जारी छ। यो OpenCode को आधिकारिक उत्पादन होइन।"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile is een native client voor opencode-sessies — werk in uitvoering. Het is geen officieel OpenCode-product."
+            "value" : "MaliCode is een native client voor opencode-sessies — werk in uitvoering. Het is geen officieel OpenCode-product."
           }
         },
         "pa-Arab" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile opencode سیشناں لئی اک نیٹو کلائنٹ اے — حالے ایس تے کم چل رہیا اے۔ ایہہ OpenCode دا سرکاری پروڈکٹ نہیں۔"
+            "value" : "MaliCode opencode سیشناں لئی اک نیٹو کلائنٹ اے — حالے ایس تے کم چل رہیا اے۔ ایہہ OpenCode دا سرکاری پروڈکٹ نہیں۔"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile to natywny klient sesji opencode — w trakcie rozwoju. To nie jest oficjalny produkt OpenCode."
+            "value" : "MaliCode to natywny klient sesji opencode — w trakcie rozwoju. To nie jest oficjalny produkt OpenCode."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O OpenCode Mobile é um cliente nativo para sessões do opencode — em desenvolvimento. Não é um produto oficial do OpenCode."
+            "value" : "O MaliCode é um cliente nativo para sessões do opencode — em desenvolvimento. Não é um produto oficial do OpenCode."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile este un client nativ pentru sesiunile opencode — în lucru. Nu este un produs OpenCode oficial."
+            "value" : "MaliCode este un client nativ pentru sesiunile opencode — în lucru. Nu este un produs OpenCode oficial."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile — нативный клиент для сессий opencode, ещё в разработке. Это не официальный продукт OpenCode."
+            "value" : "MaliCode — нативный клиент для сессий opencode, ещё в разработке. Это не официальный продукт OpenCode."
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile යනු opencode සැසි සඳහා වන නේටිව් ක්ලයන්ට් යෙදුමකි — සංවර්ධනය වෙමින් පවතී. එය නිල OpenCode නිෂ්පාදනයක් නොවේ."
+            "value" : "MaliCode යනු opencode සැසි සඳහා වන නේටිව් ක්ලයන්ට් යෙදුමකි — සංවර්ධනය වෙමින් පවතී. එය නිල OpenCode නිෂ්පාදනයක් නොවේ."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je natívny klient pre relácie opencode – práca na ňom stále prebieha. Nie je to oficiálny produkt OpenCode."
+            "value" : "MaliCode je natívny klient pre relácie opencode – práca na ňom stále prebieha. Nie je to oficiálny produkt OpenCode."
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je izvorni odjemalec za seje opencode – delo v teku. Ni uradni izdelek OpenCode."
+            "value" : "MaliCode je izvorni odjemalec za seje opencode – delo v teku. Ni uradni izdelek OpenCode."
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile është një klient nativ për sesionet opencode — në zhvillim e sipër. Nuk është produkt zyrtar i OpenCode."
+            "value" : "MaliCode është një klient nativ për sesionet opencode — në zhvillim e sipër. Nuk është produkt zyrtar i OpenCode."
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile је изворни клијент за opencode сесије — рад у току. Није званични OpenCode производ."
+            "value" : "MaliCode је изворни клијент за opencode сесије — рад у току. Није званични OpenCode производ."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile är en inbyggd klient för opencode-sessioner – under utveckling. Det är inte en officiell OpenCode-produkt."
+            "value" : "MaliCode är en inbyggd klient för opencode-sessioner – under utveckling. Det är inte en officiell OpenCode-produkt."
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile муштарии мобилии сессияҳои opencode аст — дар ҳоли таҳия. Ин маҳсулоти расмии OpenCode нест."
+            "value" : "MaliCode муштарии мобилии сессияҳои opencode аст — дар ҳоли таҳия. Ин маҳсулоти расмии OpenCode нест."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile เป็นไคลเอนต์เนทีฟสำหรับเซสชัน opencode ซึ่งยังอยู่ระหว่างพัฒนา และไม่ใช่ผลิตภัณฑ์อย่างเป็นทางการของ OpenCode"
+            "value" : "MaliCode เป็นไคลเอนต์เนทีฟสำหรับเซสชัน opencode ซึ่งยังอยู่ระหว่างพัฒนา และไม่ใช่ผลิตภัณฑ์อย่างเป็นทางการของ OpenCode"
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile opencode sessiýalary üçin native kliýent — işlenip düzülýär. Ol resmi OpenCode önümi däl."
+            "value" : "MaliCode opencode sessiýalary üçin native kliýent — işlenip düzülýär. Ol resmi OpenCode önümi däl."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile, opencode oturumları için yerel bir istemcidir — geliştirilmeye devam ediyor. Resmî bir OpenCode ürünü değildir."
+            "value" : "MaliCode, opencode oturumları için yerel bir istemcidir — geliştirilmeye devam ediyor. Resmî bir OpenCode ürünü değildir."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile — нативний клієнт для сесій opencode, у розробці. Це не офіційний продукт OpenCode."
+            "value" : "MaliCode — нативний клієнт для сесій opencode, у розробці. Це не офіційний продукт OpenCode."
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile، opencode سیشنز کے لیے ایک نیٹو کلائنٹ ہے — ابھی زیرِ تکمیل۔ یہ OpenCode کی سرکاری پروڈکٹ نہیں ہے۔"
+            "value" : "MaliCode، opencode سیشنز کے لیے ایک نیٹو کلائنٹ ہے — ابھی زیرِ تکمیل۔ یہ OpenCode کی سرکاری پروڈکٹ نہیں ہے۔"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile — opencode seanslari uchun mahalliy klient, ish davom etmoqda. Bu rasmiy OpenCode mahsuloti emas."
+            "value" : "MaliCode — opencode seanslari uchun mahalliy klient, ish davom etmoqda. Bu rasmiy OpenCode mahsuloti emas."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile là ứng dụng khách gốc cho các phiên opencode — đang trong quá trình phát triển. Đây không phải sản phẩm chính thức của OpenCode."
+            "value" : "MaliCode là ứng dụng khách gốc cho các phiên opencode — đang trong quá trình phát triển. Đây không phải sản phẩm chính thức của OpenCode."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile 是 opencode 会话的原生客户端，仍在开发中。它不是 OpenCode 官方产品。"
+            "value" : "MaliCode 是 opencode 会话的原生客户端，仍在开发中。它不是 OpenCode 官方产品。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile 是 opencode 工作階段的原生用戶端，仍在開發中。它不是 OpenCode 的官方產品。"
+            "value" : "MaliCode 是 opencode 工作階段的原生用戶端，仍在開發中。它不是 OpenCode 的官方產品。"
           }
         }
       }
@@ -332643,379 +332643,379 @@
         "am" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ተቆልፏል"
+            "value" : "MaliCode ተቆልፏል"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile مقفل"
+            "value" : "MaliCode مقفل"
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile kilidlənib"
+            "value" : "MaliCode kilidlənib"
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile е заключено"
+            "value" : "MaliCode е заключено"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile লক করা আছে"
+            "value" : "MaliCode লক করা আছে"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je zaključan"
+            "value" : "MaliCode je zaključan"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile està bloquejat"
+            "value" : "MaliCode està bloquejat"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je zamčený"
+            "value" : "MaliCode je zamčený"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile er låst"
+            "value" : "MaliCode er låst"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ist gesperrt"
+            "value" : "MaliCode ist gesperrt"
           }
         },
         "dv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ލޮކްކޮށްފައި"
+            "value" : "MaliCode ލޮކްކޮށްފައި"
           }
         },
         "dz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ཟྭ་བཀག་ཡོདཔ་ཨིན།"
+            "value" : "MaliCode ཟྭ་བཀག་ཡོདཔ་ཨིན།"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το OpenCode Mobile είναι κλειδωμένο"
+            "value" : "Το MaliCode είναι κλειδωμένο"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile is locked"
+            "value" : "MaliCode is locked"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile está bloqueada"
+            "value" : "MaliCode está bloqueada"
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile on lukustatud"
+            "value" : "MaliCode on lukustatud"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile قفل است"
+            "value" : "MaliCode قفل است"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile on lukittu"
+            "value" : "MaliCode on lukittu"
           }
         },
         "fo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile er læst"
+            "value" : "MaliCode er læst"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile est verrouillé"
+            "value" : "MaliCode est verrouillé"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile נעולה"
+            "value" : "MaliCode נעולה"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile लॉक है"
+            "value" : "MaliCode लॉक है"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je zaključan"
+            "value" : "MaliCode je zaključan"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Az OpenCode Mobile zárolva van"
+            "value" : "Az MaliCode zárolva van"
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile-ը կողպված է"
+            "value" : "MaliCode-ը կողպված է"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile terkunci"
+            "value" : "MaliCode terkunci"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile er læst"
+            "value" : "MaliCode er læst"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile è bloccata"
+            "value" : "MaliCode è bloccata"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobileはロックされています"
+            "value" : "MaliCodeはロックされています"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ჩაკეტილია"
+            "value" : "MaliCode ჩაკეტილია"
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ត្រូវបានចាក់សោ"
+            "value" : "MaliCode ត្រូវបានចាក់សោ"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile 잠김"
+            "value" : "MaliCode 잠김"
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ຖືກລັອກ"
+            "value" : "MaliCode ຖືກລັອກ"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile užrakinta"
+            "value" : "MaliCode užrakinta"
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ir bloķēts"
+            "value" : "MaliCode ir bloķēts"
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile е заклучен"
+            "value" : "MaliCode е заклучен"
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile түгжигдсэн"
+            "value" : "MaliCode түгжигдсэн"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile dikunci"
+            "value" : "MaliCode dikunci"
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ကို လော့ခ်ချထားသည်"
+            "value" : "MaliCode ကို လော့ခ်ချထားသည်"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile er låst"
+            "value" : "MaliCode er låst"
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile लक गरिएको छ"
+            "value" : "MaliCode लक गरिएको छ"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile is vergrendeld"
+            "value" : "MaliCode is vergrendeld"
           }
         },
         "pa-Arab" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile لاک اے"
+            "value" : "MaliCode لاک اے"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile jest zablokowany"
+            "value" : "MaliCode jest zablokowany"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O OpenCode Mobile está bloqueado"
+            "value" : "O MaliCode está bloqueado"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile este blocată"
+            "value" : "MaliCode este blocată"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile заблокирован"
+            "value" : "MaliCode заблокирован"
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile අගුලු දමා ඇත"
+            "value" : "MaliCode අගුලු දමා ඇත"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je zamknutý"
+            "value" : "MaliCode je zamknutý"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile je zaklenjen"
+            "value" : "MaliCode je zaklenjen"
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile është i kyçur"
+            "value" : "MaliCode është i kyçur"
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile је закључан"
+            "value" : "MaliCode је закључан"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile är låst"
+            "value" : "MaliCode är låst"
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile қулф аст"
+            "value" : "MaliCode қулф аст"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile ถูกล็อกอยู่"
+            "value" : "MaliCode ถูกล็อกอยู่"
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile gulplanan"
+            "value" : "MaliCode gulplanan"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile kilitli"
+            "value" : "MaliCode kilitli"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile заблоковано"
+            "value" : "MaliCode заблоковано"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile لاک ہے"
+            "value" : "MaliCode لاک ہے"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile qulflangan"
+            "value" : "MaliCode qulflangan"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile đã bị khóa"
+            "value" : "MaliCode đã bị khóa"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile 已锁定"
+            "value" : "MaliCode 已锁定"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile 已鎖定"
+            "value" : "MaliCode 已鎖定"
           }
         }
       }
@@ -333026,379 +333026,379 @@
         "am" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "dv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "dz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "fo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "pa-Arab" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OpenCode Mobile"
+            "value" : "MaliCode"
           }
         }
       }

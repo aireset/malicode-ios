@@ -34,15 +34,15 @@
 		<string>remote-notification</string>
 	</array>
 	<key>NSFaceIDUsageDescription</key>
-	<string>OpenCode Mobile uses Face ID to unlock the app when App Lock is on.</string>
+	<string>MaliCode uses Face ID to unlock the app when App Lock is on.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>OpenCode Mobile uses the camera to scan an OpenCode 2 pairing QR from your computer.</string>
+	<string>MaliCode uses the camera to scan an OpenCode 2 pairing QR from your computer.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>OpenCode Mobile uses the microphone for on-device composer dictation. Audio stays on this device.</string>
+	<string>MaliCode uses the microphone for on-device composer dictation. Audio stays on this device.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>OpenCode Mobile saves images from a session to your photo library when you choose Save Image.</string>
+	<string>MaliCode saves images from a session to your photo library when you choose Save Image.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>OpenCode Mobile uses on-device speech recognition to insert text into the composer. Audio stays on this device.</string>
+	<string>MaliCode uses on-device speech recognition to insert text into the composer. Audio stays on this device.</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<!-- Arbitrary loads stay on deliberately. The server lives on the user's own machine,
