@@ -54,15 +54,56 @@ class ArchiveTest(unittest.TestCase):
         self.assertIn(error, result.stderr)
         self.assertNotIn("Traceback", result.stderr)
 
-    def pack(self, extra=()):
-        path = self.archive.parent / "MaliCode-unsigned.xcarchive.zip"
+    def pack(self, extra=(), *, ipa=False):
+        path = self.archive.parent / ("Demo Export.ipa" if ipa else "MaliCode-unsigned.xcarchive.zip")
+        root = self.app if ipa else self.archive
+        prefix = Path("Payload") if ipa else Path()
         with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-            for source in self.archive.rglob("*"):
+            for source in root.rglob("*"):
                 if source.is_file():
-                    archive.write(source, source.relative_to(self.archive.parent))
+                    archive.write(source, prefix / source.relative_to(root.parent))
             for name, data in extra:
                 archive.writestr(name, data)
         self.archive = path
+
+    def test_ipa_checks_only_the_exported_app_without_unpacking_it(self):
+        self.pack([
+            ("SwiftSupport/iphoneos/libswiftCore.dylib", b"private-example"),
+            ("Symbols/Debug.app/Info.plist", b"not a plist"),
+            ("Other/FirebaseDemo.bundle/Info.plist", b""),
+        ], ipa=True)
+        before = self.archive.read_bytes()
+        self.verify("--version", "1.2.3", "--build", "42", "--reject-firebase-files")
+        self.assertFalse((self.archive.parent / "Payload").exists())
+        self.assertEqual(self.archive.read_bytes(), before)
+        self.verify("--version", "2.0.0", error="CFBundleShortVersionString")
+        self.verify("--build", "43", error="CFBundleVersion")
+        self.verify(app_id=None, error="app CFBundleIdentifier")
+
+    def test_ipa_requires_payload_even_when_it_contains_an_archive(self):
+        self.pack()
+        self.archive = self.archive.rename(self.archive.with_suffix(".ipa"))
+        self.verify(error="Payload")
+
+    def test_ipa_requires_a_single_direct_app(self):
+        self.pack([("Payload/Second.app/Info.plist", b"private-example")], ipa=True)
+        self.verify(error="one .app")
+
+    def test_ipa_checks_the_embedded_notification_extension(self):
+        self.write(self.extension, {**self.service, "CFBundleVersion": "43"})
+        self.pack(ipa=True)
+        self.verify(error="Notification CFBundleVersion")
+
+    def test_ipa_requires_the_notification_extension(self):
+        (self.extension / "Info.plist").unlink()
+        self.pack(ipa=True)
+        self.verify(error="PlugIns")
+
+    def test_ipa_rejects_firebase_in_the_extension_only_when_requested(self):
+        (self.extension / "GoogleService-Info.plist").write_bytes(b"private-example")
+        self.pack(ipa=True)
+        self.verify()
+        self.verify("--reject-firebase-files", error="Google service configuration")
 
     def test_workflow_zip_reads_only_metadata_without_expanding_the_app(self):
         self.write(self.extension.parent / "Widget.appex", {

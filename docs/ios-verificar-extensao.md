@@ -24,6 +24,18 @@ python3 -B scripts/check-ios-notification-extension.py 'MaliCode-unsigned.xcarch
 
 O ZIP deve conter um único diretório `.xcarchive` na raiz. A ferramenta recusa entradas com nomes repetidos e limita cada `Info.plist` lido no ZIP a 1 MiB. Ela lê os metadados do app e das extensões em memória. Nenhum executável é aberto ou extraído. Confira o commit da execução separadamente para saber que revisão produziu o arquivo.
 
+## Conferir o IPA exportado
+
+Se houver um arquivo `.ipa` exportado para o TestFlight, confira o próprio pacote antes do envio. A versão e o número no exemplo são fictícios. Use os valores esperados para o pacote exportado.
+
+```sh
+python3 -B scripts/check-ios-notification-extension.py 'MaliCode.ipa' --version 1.2.3 --build 42 --reject-firebase-files
+```
+
+Use Python 3.9 ou posterior. O verificador lê o IPA em memória sem extrair o aplicativo. Ele exige um único `.app` diretamente em `Payload` e procura o serviço de notificações em `PlugIns` dentro desse app. Arquivos auxiliares como `SwiftSupport` e `Symbols` ficam fora da análise. Valem os mesmos limites do ZIP para entradas repetidas e tamanho de cada `Info.plist`.
+
+Se faltar `Payload`, confira se selecionou o IPA exportado. O ZIP do workflow tem uma estrutura diferente. Renomear a extensão do arquivo não converte um formato no outro. Este comando não assina nem envia o app para a Apple.
+
 ## Conferir os arquivos do Firebase antes de distribuir
 
 Para um build candidato do MaliCode, inclua `--reject-firebase-files` na conferência. O exemplo usa valores fictícios. Troque a versão e o número pelos da execução que produziu o ZIP.
@@ -33,7 +45,7 @@ python3 -B scripts/check-ios-notification-extension.py 'MaliCode-unsigned.xcarch
   --version 1.2.3 --build 42 --reject-firebase-files
 ```
 
-A mesma opção funciona sobre o diretório `.xcarchive`. Depois de validar os metadados, a ferramenta examina os nomes dentro do app, inclusive nas extensões. Há duas situações que interrompem a conferência.
+A mesma opção funciona no diretório `.xcarchive` e no IPA exportado. Depois de validar os metadados, a ferramenta examina os nomes dentro do app, inclusive nas extensões. Há duas situações que interrompem a conferência.
 
 - Um arquivo chamado `GoogleService-Info.plist`.
 - Um nome que começa por `Firebase` ou `libFirebase` e termina em `.framework`, `.xcframework`, `.bundle`, `.dylib` ou `.a`. A comparação ignora a diferença entre maiúsculas e minúsculas.
