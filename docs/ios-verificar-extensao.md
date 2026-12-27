@@ -12,9 +12,21 @@ python3 -B scripts/test_ios_notification_extension.py -v
 
 O [teste](../scripts/test_ios_notification_extension.py) cria diretórios temporários com dados fictícios. Há casos com nomes que contêm espaços, arquivos XML e binários, outra extensão válida, dois serviços de notificações, versão divergente, dados ausentes, arquivo corrompido e links simbólicos. O teste confirma que os arquivos originais continuam intactos.
 
-## Examinar um arquivo local de teste
+## Examinar o ZIP do workflow
 
-Use o diretório `.xcarchive` já descompactado de um build do fork. Não é preciso instalar nem executar o app. Se a marca da PR #2 ainda não estiver integrada, os identificadores herdados vão falhar na verificação padrão.
+O [workflow do fork](../.github/workflows/malicode-ios-archive.yml) prepara um ZIP sem assinatura. Use o arquivo interno chamado `MaliCode-unsigned.xcarchive.zip` da execução de teste. Se o download veio em outro ZIP, abra apenas esse invólucro para obter o arquivo interno. Mantenha o `.xcarchive` compactado.
+
+Com Python 3.9 ou posterior, indique o caminho do ZIP. Substitua a versão e o número de execução fictícios pelos valores do build que você quer conferir.
+
+```sh
+python3 -B scripts/check-ios-notification-extension.py 'MaliCode-unsigned.xcarchive.zip' --version 1.2.3 --build 42
+```
+
+O ZIP deve conter um único diretório `.xcarchive` na raiz. A ferramenta recusa entradas com nomes repetidos e limita cada `Info.plist` lido no ZIP a 1 MiB. Ela lê os metadados do app e das extensões em memória. Nenhum executável é aberto ou extraído. Confira o commit da execução separadamente para saber que revisão produziu o arquivo.
+
+## Examinar uma pasta local de teste
+
+Se o build do fork já estiver descompactado, informe o diretório `.xcarchive`. Os campos conferidos são os mesmos nos dois formatos.
 
 ```sh
 python3 -B scripts/check-ios-notification-extension.py 'MaliCode.xcarchive'
@@ -25,6 +37,8 @@ Para também comparar os valores com o build solicitado, informe a versão e o n
 ```sh
 python3 -B scripts/check-ios-notification-extension.py 'MaliCode.xcarchive' --version 1.2.3 --build 42
 ```
+
+## Interpretar o resultado
 
 O [verificador](../scripts/check-ios-notification-extension.py) procura um único `.app` em `Products/Applications`. Em `PlugIns`, procura um único `.appex` cujo `NSExtensionPointIdentifier` seja `com.apple.usernotifications.service`. Uma extensão de outro tipo pode coexistir.
 
@@ -39,4 +53,4 @@ O argumento `--app-id com.example.demo` permite ensaiar com outro identificador 
 
 O código de saída zero indica que os metadados conferem. Se a verificação falhar, confira a etapa de incorporação da extensão, os identificadores e os valores de `MARKETING_VERSION` e `CURRENT_PROJECT_VERSION` dos dois alvos. Corrija o projeto ou a configuração do build e gere outro arquivo de teste. Alterar o pacote pronto pode invalidar a assinatura.
 
-A ferramenta lê diretórios e arquivos `Info.plist` locais. Não acessa a rede, credenciais, perfis, dispositivos ou serviços da Apple. O resultado não atesta assinatura, direitos de acesso, funcionamento das notificações ou disponibilidade no TestFlight. Essas verificações continuam separadas.
+A ferramenta usa apenas o ZIP ou diretório local informado. Não acessa a rede, credenciais, perfis, dispositivos ou serviços da Apple. O resultado não atesta assinatura, direitos de acesso, funcionamento das notificações ou disponibilidade no TestFlight. Essas verificações continuam separadas.

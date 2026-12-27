@@ -1,10 +1,12 @@
 """Exercise the command only against disposable synthetic bundles."""
 
 import plistlib
+import stat
 import subprocess
 import sys
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 
 SCRIPT = Path(__file__).with_name("check-ios-notification-extension.py")
@@ -51,6 +53,78 @@ class ArchiveTest(unittest.TestCase):
         self.assertEqual(result.stdout, "")
         self.assertIn(error, result.stderr)
         self.assertNotIn("Traceback", result.stderr)
+
+    def pack(self, extra=()):
+        path = self.archive.parent / "MaliCode-unsigned.xcarchive.zip"
+        with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+            for source in self.archive.rglob("*"):
+                if source.is_file():
+                    archive.write(source, source.relative_to(self.archive.parent))
+            for name, data in extra:
+                archive.writestr(name, data)
+        self.archive = path
+
+    def test_workflow_zip_reads_only_metadata_without_expanding_the_app(self):
+        self.write(self.extension.parent / "Widget.appex", {
+            "CFBundleIdentifier": APP_ID + ".widget",
+            "NSExtension": {"NSExtensionPointIdentifier": "com.apple.widgetkit-extension"},
+        })
+        self.pack([("Test archive.xcarchive/dSYMs/Demo.app.dSYM/Contents/Info.plist", b"not a plist")])
+        original = self.archive.parent / "Test archive.xcarchive"
+        original.rename(original.with_suffix(".saved"))
+        before = self.archive.read_bytes()
+        self.verify("--version", "1.2.3", "--build", "42")
+        self.assertFalse(original.exists())
+        self.assertEqual(self.archive.read_bytes(), before)
+        self.verify("--build", "43", error="CFBundleVersion")
+
+    def test_zip_keeps_the_extension_checks(self):
+        self.write(self.extension, {**self.service, "CFBundleVersion": "43"})
+        self.pack()
+        self.verify(error="Notification CFBundleVersion")
+
+    def test_zip_requires_one_archive_at_the_root(self):
+        self.pack([("Other.xcarchive/Info.plist", b"private-example")])
+        self.verify(error="one .xcarchive")
+
+    def test_zip_requires_plugins(self):
+        (self.extension / "Info.plist").unlink()
+        self.pack()
+        self.verify(error="PlugIns")
+
+    def test_zip_requires_metadata_in_the_extension(self):
+        (self.extension / "Info.plist").unlink()
+        (self.extension / "Example.txt").write_bytes(b"private-example")
+        self.pack()
+        self.verify(error="Info.plist")
+
+    def test_zip_reports_an_unreadable_artifact(self):
+        self.archive = self.archive.parent / "Incomplete.zip"
+        self.archive.write_bytes(b"private-example")
+        self.verify(error="ZIP")
+
+    def test_zip_rejects_ambiguous_metadata(self):
+        self.pack()
+        with zipfile.ZipFile(self.archive, "a") as archive:
+            with self.assertWarns(UserWarning):
+                name = (self.app / "Info.plist").relative_to(self.archive.parent).as_posix()
+                archive.writestr(name, b"private-example")
+        self.verify(error="duplicate")
+
+    def test_zip_rejects_linked_bundle_metadata(self):
+        info = self.extension / "Info.plist"
+        link = zipfile.ZipInfo(info.relative_to(self.archive.parent).as_posix())
+        link.create_system = 3
+        link.external_attr = stat.S_IFLNK << 16
+        data = info.read_bytes()
+        info.unlink()
+        self.pack([(link, data)])
+        self.verify(error="Info.plist")
+
+    def test_zip_rejects_oversized_bundle_metadata(self):
+        (self.app / "Info.plist").write_bytes(b"x" * (1024 * 1024 + 1))
+        self.pack()
+        self.verify(error="Info.plist")
 
     def test_xml_and_binary_do_not_change_the_archive(self):
         def contents():
