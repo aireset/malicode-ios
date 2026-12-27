@@ -66,6 +66,109 @@ class ArchiveTest(unittest.TestCase):
                 archive.writestr(name, data)
         self.archive = path
 
+    def test_display_name_is_optional_and_checks_the_app_not_the_extension(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"}, plistlib.FMT_BINARY)
+        self.write(self.extension, {**self.service, "CFBundleDisplayName": "Notifications"})
+        self.verify("--display-name", "MaliCode", "--version", "1.2.3", "--build", "42", "--reject-firebase-files")
+        self.verify("--display-name", "private-example", error="app CFBundleDisplayName")
+        self.verify()
+
+    def test_display_name_requires_the_exact_nonempty_value(self):
+        self.verify("--display-name", "MaliCode", error="app CFBundleDisplayName")
+        for name in ("private-example", "malicode", "MaliCode ", "", 123):
+            with self.subTest(name=name):
+                self.write(self.app, {**self.app_info, "CFBundleDisplayName": name})
+                self.verify("--display-name", "MaliCode", error="app CFBundleDisplayName")
+        self.verify("--display-name", "  ", error="nonempty display name")
+
+    def test_display_name_handles_localized_overrides_and_fallback_in_a_workflow_zip(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "Demo Móvel"})
+        for locale, values, fmt in [
+            ("pt-BR", {"CFBundleDisplayName": "Demo Móvel"}, plistlib.FMT_BINARY),
+            ("de", {"NSCameraUsageDescription": "private-example"}, plistlib.FMT_XML),
+        ]:
+            folder = self.app / (locale + ".lproj")
+            folder.mkdir()
+            (folder / "InfoPlist.strings").write_bytes(plistlib.dumps(values, fmt=fmt))
+        self.pack()
+        self.verify("--display-name", "Demo Móvel")
+
+    def test_display_name_rejects_an_override_in_the_ipa_without_extracting_it(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        wrong = plistlib.dumps({"CFBundleDisplayName": "private-example"}, fmt=plistlib.FMT_BINARY)
+        self.pack([("Payload/Demo App.app/en.lproj/InfoPlist.strings", wrong)], ipa=True)
+        before = set(self.archive.parent.rglob("*"))
+        self.verify()
+        self.verify("--display-name", "MaliCode", error="localized CFBundleDisplayName")
+        self.assertEqual(before, set(self.archive.parent.rglob("*")))
+
+    def test_display_name_ignores_other_products_and_nested_resources(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        self.pack([
+            ("Payload/Demo App.app/PlugIns/Demo Notifications.appex/es.lproj/InfoPlist.strings", b"private-example"),
+            ("SwiftSupport/en.lproj/InfoPlist.strings", b"private-example"),
+        ], ipa=True)
+        self.verify("--display-name", "MaliCode")
+
+    def test_display_name_rejects_unreadable_localizations_only_when_requested(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        name = "Test archive.xcarchive/Products/Applications/Demo App.app/Base.lproj/InfoPlist.strings"
+        self.pack([(name, b"private-example")])
+        self.verify()
+        self.verify("--display-name", "MaliCode", error="InfoPlist.strings")
+
+    def test_display_name_bounds_the_size_of_localized_metadata(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        self.pack([("Payload/Demo App.app/pt.lproj/InfoPlist.strings", b" " * (1024 * 1024 + 1))], ipa=True)
+        self.verify("--display-name", "MaliCode", error="1 MiB")
+
+    def test_display_name_rejects_localization_links(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        folder = self.app / "pt.lproj"
+        folder.mkdir()
+        (folder / "InfoPlist.strings").symlink_to(self.app / "Info.plist")
+        self.verify("--display-name", "MaliCode", error="InfoPlist.strings")
+        (folder / "InfoPlist.strings").unlink()
+        folder.rmdir()
+        folder.symlink_to(self.app.parent, target_is_directory=True)
+        self.verify("--display-name", "MaliCode", error="localization")
+
+    def test_display_name_checks_every_override_and_falls_back_to_the_app(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        (self.app / "Base.lproj").mkdir()
+        folder = self.app / "pt.lproj"
+        folder.mkdir()
+        strings = folder / "InfoPlist.strings"
+        strings.write_bytes(plistlib.dumps({"CFBundleDisplayName": "MaliCode"}))
+        self.verify("--display-name", "MaliCode")
+        other = self.app / "en.lproj"
+        other.mkdir()
+        (other / "InfoPlist.strings").write_bytes(plistlib.dumps({"CFBundleDisplayName": ""}))
+        self.verify("--display-name", "MaliCode", error="localized CFBundleDisplayName")
+
+    def test_display_name_requires_dictionary_metadata(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        folder = self.app / "pt.lproj"
+        folder.mkdir()
+        strings = folder / "InfoPlist.strings"
+        strings.write_bytes(plistlib.dumps(["private-example"]))
+        self.verify("--display-name", "MaliCode", error="dictionary")
+        strings.write_bytes(b" " * (1024 * 1024 + 1))
+        self.verify("--display-name", "MaliCode", error="1 MiB")
+
+    def test_display_name_does_not_replace_identifier_or_extension_checks(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        self.write(self.extension, {**self.service, "CFBundleVersion": "43"})
+        self.pack(ipa=True)
+        self.verify("--display-name", "MaliCode", error="Notification CFBundleVersion")
+        self.verify("--display-name", "MaliCode", app_id="com.example.other", error="app CFBundleIdentifier")
+
+    def test_display_name_can_be_combined_with_the_firebase_check(self):
+        self.write(self.app, {**self.app_info, "CFBundleDisplayName": "MaliCode"})
+        self.pack([("Payload/Demo App.app/FirebaseExample.bundle/resource", b"private-example")], ipa=True)
+        self.verify("--display-name", "MaliCode")
+        self.verify("--display-name", "MaliCode", "--reject-firebase-files", error="Firebase")
+
     def test_ipa_checks_only_the_exported_app_without_unpacking_it(self):
         self.pack([
             ("SwiftSupport/iphoneos/libswiftCore.dylib", b"private-example"),

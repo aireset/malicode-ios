@@ -36,6 +36,21 @@ Use Python 3.9 ou posterior. O verificador lê o IPA em memória sem extrair o a
 
 Se faltar `Payload`, confira se selecionou o IPA exportado. O ZIP do workflow tem uma estrutura diferente. Renomear a extensão do arquivo não converte um formato no outro. Este comando não assina nem envia o app para a Apple.
 
+## Conferir o nome exibido no iPhone
+
+Use `--display-name MaliCode` para conferir o nome dentro do pacote. A opção funciona com a pasta `.xcarchive`, o ZIP do workflow e o IPA exportado. Por exemplo, para conferir o nome e a ausência dos arquivos conhecidos do Firebase em um IPA local, execute
+
+```sh
+python3 -B scripts/check-ios-notification-extension.py 'MaliCode.ipa' \
+  --display-name MaliCode --reject-firebase-files
+```
+
+A ferramenta compara o valor de `CFBundleDisplayName` no `Info.plist` do app, inclusive maiúsculas, acentos e espaços. Cada tradução direta em `*.lproj/InfoPlist.strings` que define essa chave deve informar o mesmo nome. Uma tradução sem a chave usa o nome principal. Extensões e bibliotecas podem ter nomes próprios.
+
+Use arquivos `InfoPlist.strings` compilados como listas de propriedades binárias ou XML, de até 1 MiB cada. A conferência recusa arquivos ilegíveis, formatos de texto não compilados e links simbólicos nessas traduções. Se o pacote tiver outro formato, confira os dados no Xcode. Sem a opção, a ferramenta mantém a validação anterior.
+
+O resultado cobre os metadados do pacote. Confira também o ícone e o nome na tela inicial de um iPhone de teste. Para verificar os textos dentro do app, use o idioma do aparelho.
+
 ## Conferir os arquivos do Firebase antes de distribuir
 
 Para um build candidato do MaliCode, inclua `--reject-firebase-files` na conferência. O exemplo usa valores fictícios. Troque a versão e o número pelos da execução que produziu o ZIP.
