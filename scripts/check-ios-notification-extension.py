@@ -43,16 +43,44 @@ def read_info(bundle):
     kind = Path(bundle.name).suffix
     if is_link(bundle) or not bundle.is_dir() or is_link(info) or not info.exists() or not info.is_file():
         raise ArchiveError(f"Expected a local {kind} bundle with Info.plist.")
+    return read_plist(info, f"{kind} Info.plist")
+
+
+def read_plist(info, label):
     if not isinstance(info, Path) and info.root.getinfo(info.at).file_size > 1024 * 1024:
-        raise ArchiveError("The archived Info.plist exceeds 1 MiB.")
+        raise ArchiveError(f"The archived {info.name} exceeds 1 MiB.")
     try:
         with info.open("rb") as source:
             data = plistlib.load(source)
     except (plistlib.InvalidFileException, ValueError, TypeError, ExpatError, OverflowError):
-        raise ArchiveError(f"Invalid {kind} Info.plist.") from None
+        raise ArchiveError(f"Invalid {label}.") from None
     if not isinstance(data, dict):
-        raise ArchiveError(f"Expected a dictionary in the {kind} Info.plist.")
+        raise ArchiveError(f"Expected a dictionary in the {label}.")
     return data
+
+
+def check_display_name(bundle, info, expected):
+    if info.get("CFBundleDisplayName") != expected:
+        raise ArchiveError("Unexpected app CFBundleDisplayName.")
+
+    # Only direct localizations belong to the app. Extensions and embedded frameworks have their own names.
+    for folder in bundle.iterdir():
+        if not folder.name.endswith(".lproj"):
+            continue
+        if is_link(folder) or not folder.is_dir():
+            raise ArchiveError("Expected a local app localization directory.")
+        strings = folder / "InfoPlist.strings"
+        if is_link(strings):
+            raise ArchiveError("Expected a local InfoPlist.strings file.")
+        if not strings.exists():
+            continue
+        if not strings.is_file():
+            raise ArchiveError("Expected a local InfoPlist.strings file.")
+        if isinstance(strings, Path) and strings.stat().st_size > 1024 * 1024:
+            raise ArchiveError("The local InfoPlist.strings exceeds 1 MiB.")
+        values = read_plist(strings, "InfoPlist.strings")
+        if values.get("CFBundleDisplayName", expected) != expected:
+            raise ArchiveError("Unexpected localized CFBundleDisplayName.")
 
 
 def product_names(app):
@@ -82,15 +110,16 @@ def check_firebase_files(app):
             raise ArchiveError("Found a Firebase framework, library or resource bundle in the app.")
 
 
-def check(archive, app_id, version, build, *, reject_firebase_files):
+def check(archive, app_id, version, build, *, reject_firebase_files, display_name=None):
     if Path(archive.name).suffix != ".xcarchive" or is_link(archive) or not archive.is_dir():
         raise ArchiveError("Expected a local, unpacked .xcarchive directory.")
     check_product(
-        archive, ("Products", "Applications"), app_id, version, build, reject_firebase_files=reject_firebase_files,
+        archive, ("Products", "Applications"), app_id, version, build,
+        reject_firebase_files=reject_firebase_files, display_name=display_name,
     )
 
 
-def check_product(root, folders, app_id, version, build, *, reject_firebase_files):
+def check_product(root, folders, app_id, version, build, *, reject_firebase_files, display_name=None):
     apps = bundles(root, folders, ".app")
     if len(apps) != 1:
         raise ArchiveError(f"Expected exactly one .app in {'/'.join(folders)}.")
@@ -123,11 +152,13 @@ def check_product(root, folders, app_id, version, build, *, reject_firebase_file
         if services[0].get(key) != value:
             raise ArchiveError(f"Notification {key} differs from the app.")
 
+    if display_name is not None:
+        check_display_name(apps[0], app, display_name)
     if reject_firebase_files:
         check_firebase_files(apps[0])
 
 
-def check_zip(path, app_id, version, build, *, reject_firebase_files):
+def check_zip(path, app_id, version, build, *, reject_firebase_files, display_name=None):
     if sys.version_info < (3, 9):
         raise ArchiveError("Reading a ZIP requires Python 3.9 or later.")
     if path.is_symlink() or not path.is_file():
@@ -140,13 +171,17 @@ def check_zip(path, app_id, version, build, *, reject_firebase_files):
             root = zipfile.Path(source)
             if path.suffix.lower() == ".ipa":
                 check_product(
-                    root, ("Payload",), app_id, version, build, reject_firebase_files=reject_firebase_files,
+                    root, ("Payload",), app_id, version, build,
+                    reject_firebase_files=reject_firebase_files, display_name=display_name,
                 )
                 return
             roots = bundles(root, (), ".xcarchive")
             if len(roots) != 1:
                 raise ArchiveError("Expected exactly one .xcarchive at the root of the ZIP.")
-            check(roots[0], app_id, version, build, reject_firebase_files=reject_firebase_files)
+            check(
+                roots[0], app_id, version, build,
+                reject_firebase_files=reject_firebase_files, display_name=display_name,
+            )
     except (zipfile.BadZipFile, RuntimeError, EOFError, zlib.error):
         raise ArchiveError("Could not read the archive ZIP.") from None
 
@@ -155,6 +190,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
     parser.add_argument("--app-id", default=APP_ID, help="Expected app bundle ID")
+    parser.add_argument("--display-name", help="Expected app CFBundleDisplayName, including localized overrides")
     parser.add_argument("--version", help="Expected marketing version (MAJOR.MINOR.PATCH)")
     parser.add_argument("--build", help="Expected numeric build number")
     parser.add_argument(
@@ -166,10 +202,12 @@ def main():
     try:
         if not re.fullmatch(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+", args.app_id):
             raise ArchiveError("Expected an app bundle ID in reverse DNS notation.")
+        if args.display_name is not None and not args.display_name.strip():
+            raise ArchiveError("Expected a nonempty display name.")
         verify = check_zip if args.archive.suffix.lower() in (".zip", ".ipa") else check
         verify(
             args.archive, args.app_id, args.version, args.build,
-            reject_firebase_files=args.reject_firebase_files,
+            reject_firebase_files=args.reject_firebase_files, display_name=args.display_name,
         )
     except ArchiveError as error:
         print(error, file=sys.stderr)
@@ -178,6 +216,8 @@ def main():
         print("Could not read the archive.", file=sys.stderr)
         return 1
     print("App and notification extension identifiers, version and build match.")
+    if args.display_name is not None:
+        print("App display name matches in the base and localized metadata.")
     if args.reject_firebase_files:
         print("No matching Firebase file names found in the app.")
     return 0
